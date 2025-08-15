@@ -1,0 +1,63 @@
+<div class="profile-card">
+    <div class="profile-card__header">
+        <p class="profile-card__text">
+            Выберите один из предложенных стилей для создания фотографии профиля
+            с помощью искусственного интеллекта, отметив выбранный стиль галочкой
+            или сформируйте текстовое описание
+        </p>
+    </div>
+    <div class="profile-card__content">
+        <div class="profile-card__horizontal">
+            <label class="profile-card__image-ai__item">
+                <input type="radio" name="ai_image" value="Мужчина, фармацевт в медицинской одежде, светлые волосы" />
+                <img src="img/profile/men1.jpg" class="prompt-image"/>
+                <div class="profile-card__image-ai__selected">
+                    <img src="img/icon/done-blue.svg" alt="select icon">
+                </div>
+            </label>
+            <label class="profile-card__image-ai__item">
+                <input type="radio" name="ai_image" value="Девушка, фармацевт, в длинной медицинской одежде, собранные в прическу темные волосы" />
+                <img src="img/profile/woman1.jpg" class="prompt-image" />
+                <div class="profile-card__image-ai__selected">
+                    <img src="img/icon/done-blue.svg" alt="select icon">
+                </div>
+            </label>
+            <label class="profile-card__image-ai__item">
+                <input type="radio" name="ai_image" value="Мужчина, врач, средних лет" />
+                <img src="img/profile/men2.jpg" class="prompt-image" />
+                <div class="profile-card__image-ai__selected">
+                    <img src="img/icon/done-blue.svg" alt="select icon">
+                </div>
+            </label>
+            <label class="profile-card__image-ai__item">
+                <input type="radio" name="ai_image" value="Девушка врач" />
+                <img src="img/profile/woman2.jpg" class="prompt-image" />
+                <div class="profile-card__image-ai__selected">
+                    <img src="img/icon/done-blue.svg" alt="select icon">
+                </div>
+            </label>
+        </div>
+
+        <p class="profile-card__text">
+            Опишите, какую фотографию профиля вы хотите создать. </br>
+            Укажите стиль и желаемые детали через запятую
+        </p>
+    </div>
+    <div class="profile-card__image-ai__request">
+        <div class="profile-card__horizontal">
+            <div class="profile-card__vertical">
+                <p class="profile-card__image-ai__title">
+                    Запрос
+                </p>
+
+                <p class="profile-card__image-ai__text">
+                    <textarea id="prompt" name="prompt" rows="2">Мужчина, средний возраст, брюнет, короткие волосы, голубые глаза, острый нос, ...</textarea>
+                </p>
+            </div>
+
+            <button class="profile-card__image-ai__create-btn" id="button__image-ai">
+                Создать фото
+            </button>
+        </div>
+    </div>
+</div>

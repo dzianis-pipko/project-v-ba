@@ -1,0 +1,39 @@
+<div class="filter-dropdown" id="<%= dropdownId %>">
+    <!-- дублирование для анимации выдвижения dropdown -->
+    <div class="header-content">
+        <div class="header-content__wrap">
+            <div class="header-content__decor-wrap-global-first">
+                <div class="header-content__decor-wrap-global">
+                    <div class="header-content__decor-wrap"></div>
+                </div>
+            </div>
+
+            <p><%= title %></p>
+            <div class="bg-img close-filter" data-close-filter-id="<%= dropdownId %>"></div>
+            <!-- <img src="img/icon/arrow-down.svg" alt="arrow"> -->
+        </div>
+    </div>
+    <!-- дублирование для анимации выдвижения dropdown -->
+    <div class="dropdown-header">
+
+        <div class="dropdown-header__decor-wrap-global-first">
+            <div class="dropdown-header__decor-wrap-global">
+                <div class="dropdown-header__decor-wrap"></div>
+            </div>
+        </div>
+
+        <p><%= title %></p>
+        <div class="bg-img"></div>
+        <!-- <img src="img/icon/arrow-down.svg" alt="arrow"> -->
+    </div>
+    <ul class="options-list">
+        <% for (var i = 0; i < list.length; i++) { %>
+            <li>
+                <input type="checkbox" id="<%= list[i].text %>">
+                <label for="<%= list[i].text %>"><%= list[i].text %></label>
+            </li>
+        <% } %>
+
+        <li><button class="btn apply-button" data-dropdown-id="<%= dropdownId %>"><%= buttonText %></button></li>
+    </ul>
+</div>

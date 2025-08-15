@@ -1,0 +1,222 @@
+<%=_.template(require('../templates/header.html'))({
+    title: "Bayer",
+    menu: {},
+    isVisibleLogIn: false,
+    isFixed: true,
+    isWhite: false,
+    isSingleLogo: false,
+}) %>
+
+<%=_.template(require('../templates/menu.html'))({
+   specialLinks: [
+       {title: "Препараты", url: "products.html"},
+       {title: "Аптечное дело", url: "pharmacy.html"},
+   ],
+   spoilerTitle: "Врачебное дело",
+   spoilerLinks: [
+        {title: "Все области", url: "pharmacy.html"},
+        {title: "терапия", url: "pharmacy.html"},
+        {title: "гинекология", url: "pharmacy.html"},
+        {title: "дерматология", url: "pharmacy.html"},
+        {title: "аллергология", url: "pharmacy.html"},
+        {title: "неврология", url: "pharmacy.html"},
+        {title: "ревматология", url: "pharmacy.html"},
+        {title: "травматология", url: "pharmacy.html"},
+        {title: "гастроэнтерология", url: "pharmacy.html"},
+        {title: "проктология", url: "pharmacy.html"},
+    ],
+   mainLinks: [
+        {title: "ОПРОСЫ", url: "post_first.html"},
+        {title: "Вебинары", url: "webinars.html"},
+        {title: "новости", url: "news.html"},
+        {title: "вопрос-ответ", url: "#"},
+        {title: "Календарь событий", url: "#"},
+    ],
+}) %>
+
+<main class="post">
+    <%=_.template(require('../templates/full-screen-decor.html'))() %>
+    <%=_.template(require('../templates/breadcrumbs.html'))({
+        list: [
+            {url: '/', title: 'Главная'},
+        ],
+        target: 'post',
+    }) %>
+    <section>
+        <!-- <div aria-hidden="true">
+            <a href="#" id="back" rel="nofollow" >
+                <span class="back_btn">
+                    <img src="img/icon/post-arrow-back.svg" alt="arrow">
+                </span>
+            </a>
+        </div> -->
+        <div class="back-wrap">
+            <img class="back-icon" src="img/icon/arrowLeftMenu.svg" alt="back">
+        </div>
+        <div class="paragraph--type--mini-banner">
+            <div class="image-and-text">
+                <img class="post-top__img" src="img/post/top_img_first_article.jpg" alt="Example">
+
+            </div>
+        </div>
+    </section>
+
+    <section class="post-section">
+        <div class="container container-xl">
+            <div class="post-element-one">
+                <h1>Борьба с дефицитом витаминов и минералов во время беременности</h1>
+            </div>
+            <div class="post-element-one">
+                <div class="post-element__item-flex-one">
+                    <p>Несмотря на успехи в понимании причин осложнений
+                        беременности и появление инновационных методов
+                        диагностики, эффективных способов справиться
+                        с преэклампсией, преждевременными родами, задержкой роста
+                        плода до сих пор нет. Единственный возможный путь —
+                        предикция, которая заключается в коррекции модифицируемых
+                        факторов риска.</p>
+                    <p><span class="color">
+                        Фундамент профилактики акушерских и перинатальных
+                            осложнений
+                    </span> — по-прежнему прием фолатов и железа. ВОЗ
+                        рассматривает экзогенную дотацию фолатов как обязательный
+                        компонент прегравидарной подготовки и поддержки ранних
+                        сроков беременности.</p>
+                    <p>Для борьбы с фолатным дефицитом можно использовать  <span class="color">кальциевую соль L‑5-метилтетрагидрофолата (метафолин),
+                    </span> применение которой позволяет успешно снизить частоту дефектов нервной трубки и иных пороков развития, а также вероятность отдаленных нарушений.</p>
+                    <div class="post-element__item-flex-one mt72 mb72">
+                        <img src="img/post/middle_img_first_article.jpg" alt="Example">
+                    </div>
+                    <!-- <div class="img-inscription mt72">
+
+                    </div> -->
+                    <p>
+                        <strong>Одно из возможных последствий выраженного недостатка фолатов — мегалобластная (макроцитарная)</strong><span class="color"> анемия. </span><br>К счастью, это редкое осложнение, в отличие от его железодефицитного «аналога» — бича акушерства. Эксперты Междисциплинарной ассоциации специалистов репродуктивной медицины (МАРС) подчеркивают: железодефицит (включая латентный) у женщин репродуктивного возраста необходимо диагностировать и корригировать до возникновения анемии и наступления беременности. Его выявление должно быть основано на определении сывороточного ферритина — это «золотой стандарт» диагностики, который, однако, доступен не всем пациенткам.</p>
+
+                    <p>
+                        <span class="color">
+                        ВОЗ рекомендует назначать всем менструирующим женщинам от 15 до 49 лет ежедневную дотацию 30–60 мг элемента в течение 3 месяцев в году.</span></p>
+                    <p>
+                        <strong>
+                            Фолаты и железо — два основных компонента метаболического благополучия женщины в период до и после зачатия, но для полного успеха необходимы еще
+                            и многочисленные микронутриенты.
+                        </strong>
+                        </p>
+                </div>
+            </div>
+            <div class="post-element-one">
+                <div class="field--name-field-headline field__item mt108">Исследование «Гера»</div>
+                <div class="post-element__w800_first">
+                    <img src="img/post/snake.png" alt="Example">
+                    <div class="post-element__item-flex-one post-element__w655">
+                        <p>
+                            <strong>
+                                ВОЗ рекомендует одновременное применение нескольких микронутриентов в связи
+                                с растущим объемом доказательств того, что многокомпонентный витаминно-минеральный комплекс (ВМК) снижает риск перинатальных осложнений более эффективно по сравнению
+                                с монопрепаратами фолиевой кислоты.
+                            </strong></p>
+                        <p>
+                            <strong>
+                                Одна из таких работ — наблюдательное исследование «Гера». Это первое многоцентровое исследование распространенности полиморфизма С677Т гена MTFHR, который влияет на уровень фолатов
+                                в плазме крови, а также динамики уровня фолатов на фоне приема ВМК с 400 мкг метафолина в российской популяции.
+                            </strong></p>
+                        <p>
+                            <strong>В исследовании участвовали 200 женщин европеоидной расы из семи городов России.</strong></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="post-element-one">
+                <div class="field__item post-element__item-flex-one mb72">
+                    <div class="layout-col-2">
+                        <div class="field--name-field-content reverse blue-article">
+                            <!-- <div class="field__item-left ml20" style="margin-bottom: 0px;">
+                                <img class="img604x392" src="img/default-image.jpg" alt="Example">
+                            </div> -->
+                            <div class="field__item-right post-element__w800_second" style="margin-bottom: 0px;">
+                               <div class="post-element__item-text left-w100 fs28">
+                                    <h2>Основными целями было:</h2>
+                                    <ul>
+                                        <li class="check2" >
+                                            <img src="img/icon/check.svg" alt="check">
+                                            <div>оценить динамику концентрации фолатов в плазме крови на фоне применения 400 мкг метафолина
+                                                в составе ВМК;</div>
+                                        </li>
+                                        <li class="check2">
+                                            <img src="img/icon/check.svg" alt="check">
+                                            <div>оценить безопасность и переносимость исследуемого ВМК у женщин репродуктивного возраста.</div>
+                                        </li>
+
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="post-element__item-flex-one">
+                    <p><span class="fs28">Исходно <span class="color">у 45%</span> участниц уровень фолатов был <span class="color">ниже 7 нг/мл</span>, но уже ко второму визиту средний уровень вырос <span class="color">с 5 до 12,8 нг/мл</span>, а к третьему — <span class="color">до 13,6 нг/мл</span>. Эффекта удалось добиться при всех вариантах гена MTHFR, при этом нежелательных явлений в исследовании не зарегистрировано.</span></p>
+                </div>
+            </div>
+            <div class="post-element-one">
+                <div class="field__item mt86 mb56">
+                    <div class="layout-col-2">
+                        <div class="field--name-field-content reverse white-article">
+                            <!-- <div class="field__item-left ml20" style="margin-bottom: 0px;">
+                                <img class="img604x392" src="img/default-image.jpg" alt="Example">
+                            </div> -->
+                            <div class="field__item-right post-element__w800_second" style="margin-bottom: 0px;">
+                                <h2>Заключение</h2>
+                                <p>Для эффективного восполнения фолатов женщинам, планирующим беременность, рекомендуется сразу назначать ВМК с 400 мкг метафолина в составе, поскольку, согласно принципам предиктивного акушерства, предотвратить патологическое состояние гораздо легче, чем бороться с его последствиями. В частности, коррекция микронутриентных нарушений — важный механизм снижения частоты пороков развития, материнской и младенческой смертности, внутриутробной гибели плода и других осложнений.</p>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="post-element__item-flex-one left">
+                    <div class="source"><strong>Источник:</strong></div>
+                    <div class="source__item">В. Е. Радзинский, О. И. Климова, Н. В. Мингалёва и соавт. Против дефицита: по следам новых рекомендаций ВОЗ (2020). Преодоление недостатка витаминов и минералов как компонент ведения беременности: итоги российской открытой наблюдательной программы «Гера». Информационный бюллетень. — М.: Редакция журнала StatusPraesens, 2022. — 8 с.
+                    </div>
+                    <div class="source__item">
+                        CH-20231220-70</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="post-section">
+        <div class="container container-xl">
+            <div class="btn bottom-btns">
+                <div class="bottom-btns__item">
+                    <p>Смотреть больше по теме:</p>
+                </div>
+                <div class="bottom-btns__item">
+                    <button id="post-btn">
+                        <div class="btns-item__text">
+                            <h5>Тематика 1</h5>
+                        </div>
+                    </button>
+                    <button id="post-btn">
+                        <div class="btns-item__text">
+                            <h5>Тематика 2</h5>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- <%=_.template(require('../templates/full-screen-decor.html'))() %>
+    <%=_.template(require('../templates/breadcrumbs.html'))({
+        list: [
+            {url: '/', title: 'Главная'},
+        ],
+        target: 'Препараты',
+    }) %>
+   <section class="post-section">
+
+   </section> -->
+
+<!-- >>>>>>> assets/src/html/pages/post.html -->
+</main>
+
+<%=_.template(require('../templates/footer.html'))() %>

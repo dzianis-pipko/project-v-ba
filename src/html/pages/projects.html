@@ -1,0 +1,112 @@
+<%=_.template(require('../templates/header.html'))({
+     title: "Bayer",
+     menu: {},
+     isVisibleLogIn: false,
+     isFixed: false,
+     isWhite: false,
+     isSingleLogo: true,
+}) %>
+
+<%=_.template(require('../templates/menu.html'))({
+    specialLinks: [
+        {title: "Препараты", url: "products.html"},
+        {title: "Аптечное дело", url: "pharmacy.html"},
+    ],
+    spoilerTitle: "Врачебное дело",
+    spoilerLinks: [
+        {title: "Все области", url: "pharmacy.html"},
+        {title: "терапия", url: "pharmacy.html"},
+        {title: "гинекология", url: "pharmacy.html"},
+        {title: "дерматология", url: "pharmacy.html"},
+        {title: "аллергология", url: "pharmacy.html"},
+        {title: "неврология", url: "pharmacy.html"},
+        {title: "ревматология", url: "pharmacy.html"},
+        {title: "травматология", url: "pharmacy.html"},
+        {title: "гастроэнтерология", url: "pharmacy.html"},
+        {title: "проктология", url: "pharmacy.html"},
+    ],
+    mainLinks: [
+        {title: "ОПРОСЫ", url: "post.html"},
+        {title: "Вебинары", url: "webinars.html"},
+        {title: "новости", url: "news.html"},
+        {title: "вопрос-ответ", url: "#"},
+        {title: "Календарь событий", url: "#"},
+    ],
+}) %>
+
+<main class="projects">
+    <%=_.template(require('../templates/full-screen-decor.html'))() %>
+    <%=_.template(require('../templates/breadcrumbs.html'))({
+        list: [
+            {url: '/', title: 'Главная'},
+        ],
+        target: 'Все области',
+    }) %>
+    <section class="projects-section-header">
+        <div class="container container-xl">
+            <div class="projects-header">
+                <h1>Проекты</h1>
+            </div>
+        </div>
+    </section>
+    <section class="projects-section-content">
+        <div class="container container-xl">
+            <%=_.template(require('../templates/projects/projects-card.html'))({
+                lists: [
+                    {
+                        srcBgVideo: "img/video/first-video.mp4",
+                        srcFirstDecor: "/img/projects/projects-first-green-decor.png",
+                        srcSecondDecor: "/img/projects/projects-second-green-decor.png",
+                        modClass: "projects-card--big-first",
+                        projectsCardWrapper: "projects-card-wrapper-big",
+                        title: "Project name",
+                        desc: "Ut enim ad minim veniam, quis nostrud exercitation ullamco Laboris nisi ut aliquip ex ea commodo consequat",
+                        targetLink: "project.html",
+                    },
+                    {
+                        srcBgVideo: "img/video/second-video.mp4",
+                        srcFirstDecor: "/img/projects/projects-first-red-decor.png",
+                        srcSecondDecor: "/img/projects/projects-second-red-decor.png",
+                        modClass: "projects-card--big-second",
+                        projectsCardWrapper: "projects-card-wrapper-big",
+                        title: "Project name",
+                        desc: "Ut enim ad minim veniam, quis nostrud exercitation ullamco Laboris nisi ut aliquip ex ea commodo consequat",
+                        targetLink: "project.html",
+                    },
+                    {
+                        srcBgVideo: "img/video/third-video.mp4",
+                        srcFirstDecor: "/img/projects/projects-first-blue-decor.png",
+                        srcSecondDecor: "/img/projects/projects-second-blue-decor.png",
+                        modClass: "projects-card--small",
+                        projectsCardWrapper: "projects-card-wrapper-small",
+                        title: "Project name",
+                        desc: "it amet porttitor eget dolor morbi non. Nunc faucibus a pellentesque sit amet porttitor eget dolor morbi. Proin nibh nisl condimentum id venenatis a condimentum",
+                        targetLink: "project.html",
+                    },
+                    {
+                        srcBgVideo: "img/video/third-video.mp4",
+                        srcFirstDecor: "/img/projects/projects-first-blue-decor.png",
+                        srcSecondDecor: "/img/projects/projects-second-blue-decor.png",
+                        modClass: "projects-card--small",
+                        projectsCardWrapper: "projects-card-wrapper-small",
+                        title: "Project name",
+                        desc: "it amet porttitor eget dolor morbi non. Nunc faucibus a pellentesque sit amet porttitor eget dolor morbi. Proin nibh nisl condimentum id venenatis a condimentum",
+                        targetLink: "project.html",
+                    },
+                    {
+                        srcBgVideo: "img/video/third-video.mp4",
+                        srcFirstDecor: "/img/projects/projects-first-blue-decor.png",
+                        srcSecondDecor: "/img/projects/projects-second-blue-decor.png",
+                        modClass: "projects-card--small",
+                        projectsCardWrapper: "projects-card-wrapper-small",
+                        title: "Project name",
+                        desc: "it amet porttitor eget dolor morbi non. Nunc faucibus a pellentesque sit amet porttitor eget dolor morbi. Proin nibh nisl condimentum id venenatis a condimentum",
+                        targetLink: "project.html",
+                    },
+                ],
+            }) %>
+        </div>
+    </section>
+</main>
+
+<%=_.template(require('../templates/footer.html'))() %>

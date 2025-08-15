@@ -1,0 +1,172 @@
+.project {
+    background-color: $color-extraLightGray;
+
+    .dropdown-wrap-project {
+
+        h2 {
+            font-size: 50px;
+            font-weight: 700;
+            line-height: 80px;
+            margin-left: 36px;
+            margin-right: 196px;
+        }
+
+        width: 100%;
+        margin-bottom: 48px;
+        display: flex;
+        justify-content: flex-start;
+        gap: 32px;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .project-link-pagination {
+        width: 235px;
+        height: 48px;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        margin: 0 auto;
+        margin-bottom: 40px;
+
+
+        img {
+            width: 9px;
+            height: 18px;
+            margin-right: 18px;
+            transition: all .3s ease-in-out;
+        }
+
+        p {
+            font-family: $fontBdIt;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 19px;
+            color: $color-lightRed;
+            text-transform: uppercase;
+        }
+
+        &:hover {
+            img {
+                margin-right: 38px;
+                transition: all .3s ease-in-out;
+            }
+        }
+    }
+}
+
+.project-header {
+    position: relative;
+    width: 100%;
+    height: 810px;
+    overflow: hidden;
+    margin-bottom: 50px;
+
+    &:hover {
+        .project-header-decor-third {
+            right: 367px;
+        }
+        .project-header-decor-second {
+            right: 277px;
+        }
+        .project-header-decor-first {
+            right: 177px;
+        }
+
+        video {
+            transform: scale(1.1);
+        }
+    }
+
+    video {
+        width: 70%;
+        height: 100%;
+        object-fit: cover;
+        object-position: right top;
+        transition: all .3s ease-in-out;
+        position: absolute;
+        right: 0;
+        z-index: 0;
+    }
+
+    &-decor-first {
+        position: absolute;
+        top: 0;
+        right: 30px;
+        width: 100%;
+        height: 100%;
+        background-image: url('/wp-content/themes/bayer/assets/src/img/project/project-decor-first.png');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        transition: all .3s ease-in-out;
+        z-index: 0;
+    }
+    &-decor-second {
+        position: absolute;
+        top: 0;
+        right: 30px;
+        width: 100%;
+        height: 100%;
+        background-image: url('/wp-content/themes/bayer/assets/src/img/project/project-decor-second.png');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        transition: all .3s ease-in-out;
+        z-index: 0;
+    }
+    &-decor-third {
+        position: absolute;
+        top: 0;
+        right: 30px;
+        width: 100%;
+        height: 100%;
+        background-image: url('/wp-content/themes/bayer/assets/src/img/project/project-decor-third.png');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        transition: all .3s ease-in-out;
+        z-index: 0;
+    }
+
+    .breadcrumbs {
+        ul {
+            li {
+                color: $color-white;
+                &:not(:last-child)::after {
+                    content: '//';
+                    color: $color-white;
+                }
+                a {
+                    color: $color-white;
+                }
+            }
+        }
+        &__title {
+            color: $color-white;
+        }
+
+    }
+
+    &-content {
+        position: relative;
+        padding-left: 188px;
+        h1 {
+            width: 836px;
+            font-size: 60px;
+            font-weight: 700;
+            line-height: 46px;
+            color: $color-white;
+            margin-top: 98px;
+            margin-bottom: 145px;
+        }
+        p {
+            width: 452px;
+            font-size: 28px;
+            font-weight: 300;
+            line-height: 34px;
+            color: $color-white;
+        }
+    }
+}
+

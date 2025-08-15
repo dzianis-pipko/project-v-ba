@@ -1,0 +1,51 @@
+$grid-breakpoints: (
+  xs: 0,
+  sm: 576px,
+  md: 768px,
+  lg: 992px,
+  xl: 1200px,
+  xxl: 1500px,
+);
+
+// $font: "HelveticaNeue", -apple-system, system-ui, sans-serif;
+$font: "HelveticaNeueLTW1G", sans-serif;
+$fontBdCn: "HelveticaNeueLTW1G-BdCn", sans-serif;
+$fontBdIt: "HelveticaNeueLTW1G-BdIt", sans-serif;
+$fontWorldRoman: "HelveticaNeueWorld-55Roman", sans-serif;
+
+$color-green: #2C6636;
+$color-greenDark: #296267;
+$color-greenLight: #89D329;
+$color-greenExtraLight: #66B512;
+$color-blue: #00BCFF;
+$color-blueDark: #3591DE;
+$color-blueDark-button: #41B7E9;
+$color-blueDark-button-hover: #0091DF;
+$color-blueLight: #39f;
+$color-blueExstraDark: #00617F;
+$color-aqua: #39BFB6;
+$color-aquaLight: #4FCDC5;
+$color-deepBlue: #237690;
+$color-text: #18384F;
+$color-gray: #4B4B4B;
+$color-garyLight: #ACA9A0;
+$color-grayExtraLight: #C6C6C6;
+$color-white: #FFFFFF;
+$color-lightGray: #F4F3F2;
+$color-extraLightGray: #F8F8F8;
+$color-extraLightGraySecond: #F9F9F9;
+$color-brilliantBlue: #00617F;
+$color-red: #D30F4B;
+$color-lightRed: #FF3162;
+$color-eggplant: #624963;
+$color-darkEggplant: #443247;
+$color-bropdown: #237690;
+$color-thead: #F3F3F3;
+
+$color-hover: #1c568a;
+$color-active: #0f375b;
+$color-black: #000000;
+$color-back: #718492;
+$color-whiteLight: #eee;
+$color-whiteLightSecod: #EAEAEA;
+$color-whiteLightThird: #D7D7D7;

@@ -1,0 +1,58 @@
+<%=_.template(require('../templates/header.html'))({
+title: "",
+menu: {},
+isVisibleLogIn: false,
+isFixed: false,
+isWhite: false,
+isSingleLogo: true,
+}) %>
+
+<%=_.template(require('../templates/menu.html'))({
+    specialLinks: [
+    {title: "Препараты", url: "products.html"},
+    {title: "Аптечное дело", url: "pharmacy.html"},
+    ],
+    spoilerTitle: "Врачебное дело",
+    spoilerLinks: [
+    {title: "Все области", url: "pharmacy.html"},
+    {title: "терапия", url: "pharmacy.html"},
+    {title: "гинекология", url: "pharmacy.html"},
+    {title: "дерматология", url: "pharmacy.html"},
+    {title: "аллергология", url: "pharmacy.html"},
+    {title: "неврология", url: "pharmacy.html"},
+    {title: "ревматология", url: "pharmacy.html"},
+    {title: "травматология", url: "pharmacy.html"},
+    {title: "гастроэнтерология", url: "pharmacy.html"},
+    {title: "проктология", url: "pharmacy.html"},
+    ],
+    mainLinks: [
+    {title: "ОПРОСЫ", url: "post.html"},
+    {title: "Вебинары", url: "webinars.html"},
+    {title: "новости", url: "news.html"},
+    {title: "вопрос-ответ", url: "#"},
+    {title: "Календарь событий", url: "#"},
+    ],
+}) %>
+
+<main class="new-page">
+    <div class="new-page__cover">
+        <img src="img/news/screen_01.png" alt="news screen">
+
+        <div class="container">
+            <div class="new-page__breadcrumbs">
+                <%=_.template(require('../templates/breadcrumbs.html'))({
+                    list: [
+                        {url: '/', title: 'Главная'},
+                    ],
+                    target: 'Новости',
+                }) %>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <%=_.template(require('../templates/news/new-page.html'))() %>
+    </div>
+</main>
+
+<%=_.template(require('../templates/footer.html'))() %>

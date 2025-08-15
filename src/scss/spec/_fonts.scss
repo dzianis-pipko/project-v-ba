@@ -1,0 +1,16 @@
+$font-directory: "../fonts";
+
+@include font($font_directory, "HelveticaNeue", "HelveticaNeueLTW1G-Lt", 300, "normal");
+@include font($font_directory, "HelveticaNeue", "HelveticaNeueLTW1G-Roman", "normal", "normal");
+@include font($font_directory, "HelveticaNeue", "HelveticaNeueLTW1G-Md", 500, "normal");
+@include font($font_directory, "HelveticaNeue", "HelveticaNeueLTW1G-Bd", 700, "normal");
+@include font($font_directory, "HelveticaNeue", "HelveticaNeueLTW1G-Blk", 900, "normal");
+
+@include font($font_directory, "HelveticaNeue", "HelveticaNeueLTW1G-BdCn", 700, "normal");
+// font-family: "HelveticaNeueLTW1G-BdCn", sans-serif;
+@include font($font_directory, "HelveticaNeue", "HelveticaNeueLTW1G-BdIt", 700, "italic");
+// font-family: "elveticaNeueLTW1G-BdIt", sans-serif;
+
+@include font($font_directory, "HelveticaNeueWorld", "HelveticaNeueWorld-55Roman", "normal", "normal");
+// font-family: "HelveticaNeueWorld-55Roman", sans-serif;
+

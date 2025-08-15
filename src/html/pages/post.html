@@ -1,0 +1,284 @@
+<%=_.template(require('../templates/header.html'))({
+    title: "Bayer",
+    menu: {},
+    isVisibleLogIn: false,
+    isFixed: true,
+    isWhite: false,
+    isSingleLogo: false,
+}) %>
+
+<%=_.template(require('../templates/menu.html'))({
+   specialLinks: [
+       {title: "Препараты", url: "products.html"},
+       {title: "Аптечное дело", url: "pharmacy.html"},
+   ],
+   spoilerTitle: "Врачебное дело",
+   spoilerLinks: [
+        {title: "Все области", url: "pharmacy.html"},
+        {title: "терапия", url: "pharmacy.html"},
+        {title: "гинекология", url: "pharmacy.html"},
+        {title: "дерматология", url: "pharmacy.html"},
+        {title: "аллергология", url: "pharmacy.html"},
+        {title: "неврология", url: "pharmacy.html"},
+        {title: "ревматология", url: "pharmacy.html"},
+        {title: "травматология", url: "pharmacy.html"},
+        {title: "гастроэнтерология", url: "pharmacy.html"},
+        {title: "проктология", url: "pharmacy.html"},
+    ],
+   mainLinks: [
+        {title: "ОПРОСЫ", url: "post_first.html"},
+        {title: "Вебинары", url: "webinars.html"},
+        {title: "новости", url: "news.html"},
+        {title: "вопрос-ответ", url: "#"},
+        {title: "Календарь событий", url: "#"},
+    ],
+}) %>
+
+<main class="post">
+    <%=_.template(require('../templates/full-screen-decor.html'))() %>
+    <%=_.template(require('../templates/breadcrumbs.html'))({
+        list: [
+            {url: '/', title: 'Главная'},
+        ],
+        target: 'post',
+    }) %>
+    <section>
+        <!-- <div aria-hidden="true">
+            <a href="#" id="back" rel="nofollow" >
+                <span class="back_btn">
+                    <img src="img/icon/post-arrow-back.svg" alt="arrow">
+                </span>
+            </a>
+        </div> -->
+        <div class="back-wrap">
+            <img class="back-icon" src="img/icon/arrowLeftMenu.svg" alt="back">
+        </div>
+        <div class="paragraph--type--mini-banner">
+            <div class="image-and-text">
+                <img class="post-top__img" src="img/post/img_1920x600.png" alt="Example">
+            </div>
+        </div>
+    </section>
+
+    <section class="post-section">
+        <div class="container container-xl">
+            <div class="post-element-one">
+                <h2 class="post-element__title left">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</h2>
+                <div class="post-element two">
+                    <div class="post-element__item ">
+                        <img src="img/post/img_145x145.png" alt="Example">
+                        <p>Nullam vehicula ipsum a arcu. Pellentesque sit amet porttitor eget dolor morbi non arcu risus. Arcu ac tortor dignissim convallis. Sit amet est placerat in.</p>
+                    </div>
+                    <div class="post-element__item">
+                        <img src="img/post/img_145x145.png" alt="Example">
+                        <p>Nullam vehicula ipsum a arcu. Pellentesque sit amet porttitor eget dolor morbi non arcu risus. Arcu ac tortor dignissim convallis. Sit amet est placerat in.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="post-element-one">
+                <h3 class="mt20px post-element__title-h3 ">Lorem ipsum dolor sit amet</h3>
+                <div class="post-element three">
+                    <div class="post-element__item-flex">
+                        <img src="img/default-image.jpg" alt="Example">
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quis nobis perferendis vero iusto, in tempora voluptatem ut asperiores facilis dignissimos.</p>
+                    </div>
+                    <div class="post-element__item-flex">
+                        <img src="img/default-image.jpg" alt="Example">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam eos officiis dicta in vitae asperiores aperiam aliquid nulla delectus consequuntur?</p>
+                    </div>
+                    <div class="post-element__item-flex">
+                        <img src="img/default-image.jpg" alt="Example">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minus porro quibusdam nihil voluptatem quae quidem necessitatibus, quo consequatur minima beatae.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="post-element-one">
+                <h4 class="post-element__title-h4 left">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</h4>
+                <div class="post-element__item-flex-one">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque, iure atque reprehenderit adipisci vero molestiae deleniti consequuntur quos quo, expedita totam. Est, rerum nobis ab iure, enim obcaecati repudiandae libero doloremque tenetur repellendus temporibus non error, asperiores cupiditate recusandae. Similique amet tenetur voluptas est nisi sed ipsam nostrum quae officiis sint ipsum reprehenderit minima reiciendis delectus deleniti aperiam explicabo nulla, itaque vitae dolor. Maiores quae temporibus vel impedit tempora qui ab. Sit, tempore reiciendis. Aliquam qui nulla delectus aspernatur similique? Commodi quaerat mollitia excepturi accusamus recusandae natus unde adipisci aliquam numquam asperiores porro omnis blanditiis repellat delectus, dolore, sit distinctio?</p>
+                    <div class="img-inscription">
+                        <img src="img/post/img_1248x470.png" alt="Example">
+                        <p>Lorem ipsum dolor sit amet</p>
+                    </div>
+                </div>
+            </div>
+            <div class="post-element-one">
+                <div class="post-element__w976">
+                    <img src="img/post/img_145x145.png" alt="Example">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Consectetur libero id faucibus nisl.
+                    Quis blandit turpis cursus in. Vitae sapien pellentesque habitant morbi tristique senectus. Tincidunt tortor aliquam nulla facilisi cras fermentum odio</p>
+                </div>
+            </div>
+            <div class="post-element-one">
+                <div class="paragraph--type--cluster-composition">
+                    <div class="cluster_headline">
+                        <div class="field--name-field-headline field__item">Lorem, ipsum dolor.</div>
+                    </div>
+                    <div class="cluster-top-block">
+                        <div class="cluster-item">
+                            <div class="green paragraph--type--image-overlay" tabindex="0">
+                                <a href="#">
+                                    <article>
+                                        <div class="field field--name-image field--type-image field--label-hidden">
+                                            <img src="img/default-image.jpg" alt="Example">
+                                        </div>
+                                    </article>
+                                    <div class="teaser-content-wrapper">
+                                        <div class="teaser-text-wrapper right0">
+
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="cluster-item">
+                            <div class="pink paragraph--type--image-overlay" tabindex="0">
+                                <a href="#">
+                                    <article>
+                                        <div class="field field--name-image field--type-image field--label-hidden">
+                                            <img src="img/default-image.jpg" alt="Example">
+                                        </div>
+                                    </article>
+                                    <div class="teaser-content-wrapper">
+                                        <div class="teaser-text-wrapper">
+
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="cluster-item ">
+                            <div class="blue paragraph--type--image-overlay" tabindex="0">
+                                <a href="#">
+                                    <article>
+                                        <div class="field field--name-image field--type-image field--label-hidden">
+                                            <img src="img/default-image.jpg" alt="Example">
+                                        </div>
+                                    </article>
+                                    <div class="teaser-content-wrapper">
+                                        <div class="teaser-text-wrapper right0">
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="cluster-item cluster-margin-item mt47">
+                            <div class="paragraph paragraph--type--product-cluster   paragraph--view-mode--default">
+                                <a href="#" style="cursor: pointer;">
+                                    <div class="transform sliding_first" style="transform: translate(0%, 0px);">
+                                        <img src="img/post/img_145x145.png" alt="Example">
+                                    </div>
+                                    <div class="sliding_second" style="transform: translate(100%, 0px);margin-top: -14%;margin-left: 4%;">
+                                        <img src="img/post/img_145x145.png" alt="Example">
+                                    </div>
+                                    <h3>Lorem</h3>
+                                    <span class="read-more">
+                                        <!-- <div class="read-more__text">Read more</div>  -->
+                                        <div class="read-more__arrow">
+                                            <img src="img/icon/arrowRightButton.svg" alt="Example">
+                                        </div>
+                                        <div class="read-more__text">Read more</div>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="post-element-one">
+                <div class="post-element__w800">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+                </div>
+            </div>
+            <div class="post-element-one">
+                <div class="field__item">
+                    <div class="layout-col-2">
+                        <div class="field--name-field-content">
+                            <div class="field__item-left post-element__w720" style="margin-bottom: 0px;">
+                                <img class="img720x470" src="img/default-image.jpg" alt="Example">
+                            </div>
+                            <div class="field__item-right ml55 post-element__w469" style="margin-bottom: 0px;">
+                                <div class="post-element__item-text-p left-w100">
+                                    <ul>
+                                        <li>Arcu ac tortor dignissim convallis.
+                                            Sit amet est placerat</li>
+                                        <li>Nullam vehicula ipsum a arcu</li>
+                                        <li>Pellentesque sit amet porttitor eget dolor morbi non arcu risus</li>
+                                        <li>Rhoncus urna neque viverra justo nec ultrices dui</li>
+                                        <li>A pellentesque sit amet porttitor eget dolor morbi non</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="post-element-one">
+                <div class="field__item">
+                    <div class="layout-col-2">
+                        <div class="field--name-field-content reverse">
+                            <div class="field__item-left post-element__w604" style="margin-bottom: 0px;">
+                                <img class="img604x392" src="img/default-image.jpg" alt="Example">
+                            </div>
+                            <div class="field__item-right post-element__w604" style="margin-bottom: 0px;">
+                               <div class="post-element__item-text-p left-w100">
+                                    <h2>Lorem ipsum dolor sit amet</h2>
+                                    <ul>
+                                        <li class="check2" >
+                                            <img src="img/icon/check.svg" alt="check">
+                                            <div>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</div>
+                                        </li>
+                                        <li class="check2">
+                                            <img src="img/icon/check.svg" alt="check">
+                                            <div>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis</div>
+                                        </li>
+                                        <li class="check2">
+                                            <img src="img/icon/check.svg" alt="check">
+                                            <div>Lorem ipsum dolor sit amet consectetur</div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="post-section">
+        <div class="container container-xl">
+            <div class="btn bottom-btns">
+                <div class="bottom-btns__item">
+                    <p>Смотреть больше по теме:</p>
+                </div>
+                <div class="bottom-btns__item">
+                    <button id="post-btn">
+                        <div class="btns-item__text">
+                            <h5>Тематика 1</h5>
+                        </div>
+                    </button>
+                    <button id="post-btn">
+                        <div class="btns-item__text">
+                            <h5>Тематика 2</h5>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- <%=_.template(require('../templates/full-screen-decor.html'))() %>
+    <%=_.template(require('../templates/breadcrumbs.html'))({
+        list: [
+            {url: '/', title: 'Главная'},
+        ],
+        target: 'Препараты',
+    }) %>
+   <section class="post-section">
+
+   </section> -->
+
+<!-- >>>>>>> assets/src/html/pages/post.html -->
+</main>
+
+<%=_.template(require('../templates/footer.html'))() %>

@@ -1,0 +1,308 @@
+.filter-dropdown {
+    position: relative;
+    display: inline-block;
+    // z-index: 3;
+
+    &:hover {
+        z-index: 99;
+        .dropdown-header__decor-wrap {
+            transition: all .2s ease-in-out;
+            right: -150px;
+        }
+        .header-content__decor-wrap {
+            transition: all .2s ease-in-out;
+            right: -150px;
+        }
+        // .header-content {
+        //     opacity: 1;
+        // }
+
+    }
+
+    .dropdown-header {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        // padding-top: 19px;
+        // padding-bottom: 17px;
+        height: 56px;
+        padding-left: 25px;
+        padding-right: 25px;
+        background-color: $color-blueExstraDark;
+        cursor: pointer;
+        position: relative;
+        // overflow: hidden;
+        border: 2px solid $color-bropdown;
+        transition: width 0.3s ease;
+
+        p {
+            font-size: 20px;
+            font-weight: 500;
+            color: $color-white;
+            margin-right: 32px;
+            z-index: 4;
+        }
+        // img {
+        //     z-index: 4;
+        //     // opacity: 1;
+        // }
+        .bg-img {
+            width: 20px;
+            height: 20px;
+            z-index: 4;
+            // position: absolute;
+            // top: 50%;
+            // bottom: 0;
+            // right: 25px;
+            transform: translateY(-50%);
+            background-image: url('/wp-content/themes/bayer/assets/src/img/icon/arrow-down.svg');
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: contain;
+        }
+
+        &__decor-wrap-global-first {
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        &__decor-wrap-global {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        &__decor-wrap {
+            position: absolute;
+            z-index: 1;
+            width: 69px;
+            top: 0;
+            right: -40px;
+            bottom: 0;
+            background-color: $color-bropdown;
+            transform: scale(2) rotate(15deg);
+            transition: all .2s ease-in-out;
+
+        }
+    }
+
+    .header-content {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        width: 100%;
+        height: 100%;
+        // background-color: $color-blueExstraDark;
+        transition: width 0.3s ease-in-out; /* Анимация изменения ширины */
+        // border: 2px solid $color-bropdown;
+        z-index: 5;
+        // opacity: 0;
+
+        &__wrap {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            // padding-top: 19px;
+            // padding-bottom: 17px;
+            height: 56px;
+            padding-left: 25px;
+            padding-right: 25px;
+            background-color: $color-blueExstraDark;
+            cursor: pointer;
+            position: relative;
+            border: 2px solid $color-bropdown;
+            transition: width 0.3s ease;
+
+            p {
+                font-size: 20px;
+                font-weight: 500;
+                color: $color-white;
+                margin-right: 32px;
+                z-index: 4;
+            }
+            .bg-img {
+                width: 20px;
+                height: 20px;
+                z-index: 4;
+                position: absolute;
+                top: 50%;
+                bottom: 0;
+                right: 25px;
+                transform: translateY(-50%);
+                background-image: url('/wp-content/themes/bayer/assets/src/img/icon/arrow-down.svg');
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: contain;
+            }
+            // img {
+            //     z-index: 4;
+            //     position: absolute;
+            //     top: 50%;
+            //     bottom: 0;
+            //     right: 25px;
+            //     transform: translateY(-50%);
+            // }
+        }
+        &__wrap--edit {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            // padding-top: 19px;
+            // padding-bottom: 17px;
+            height: 56px;
+            padding-left: 25px;
+            padding-right: 25px;
+            background-color: $color-blueDark-button-hover;
+            cursor: pointer;
+            position: relative;
+            border: 2px solid $color-bropdown;
+            transition: width 0.3s ease;
+
+            .header-content__decor-wrap-global-first {
+                .header-content__decor-wrap-global {
+                    .header-content__decor-wrap {
+                        background-color: $color-blueDark-button-hover;
+                    }
+                }
+            }
+
+            p {
+                font-size: 20px;
+                font-weight: 500;
+                color: $color-white;
+                margin-right: 32px;
+                z-index: 4;
+            }
+            .bg-img {
+                width: 20px;
+                height: 20px;
+                z-index: 4;
+                position: absolute;
+                top: 50%;
+                bottom: 0;
+                right: 25px;
+                transform: translateY(-50%);
+                background-image: url('/wp-content/themes/bayer/assets/src/img/icon/close-filter.svg');
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: contain;
+            }
+            // img {
+            //     z-index: 4;
+            //     position: absolute;
+            //     top: 50%;
+            //     bottom: 0;
+            //     right: 25px;
+            //     transform: translateY(-50%);
+
+            // }
+        }
+        &__decor-wrap-global-first {
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        &__decor-wrap-global {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        &__decor-wrap {
+            position: absolute;
+            z-index: 1;
+            width: 69px;
+            top: 0;
+            right: -40px;
+            bottom: 0;
+            background-color: $color-bropdown;
+            transform: scale(2) rotate(15deg);
+            transition: all .2s ease-in-out;
+        }
+    }
+
+    .options-list {
+      list-style: none;
+      padding-top: 25px;
+      padding-bottom: 31px;
+      padding-left: 25px;
+      padding-right: 26px;
+      margin-bottom: 29px;
+      visibility: hidden;
+      opacity: 0;
+      position: absolute;
+      background-color: $color-white;
+      z-index: 7;
+      transition: visibility 0.3s ease, opacity 0.3s ease;
+        min-width: 100%;
+        border-bottom: 1px solid $color-blueExstraDark;
+        border-left: 1px solid $color-blueExstraDark;
+        border-right: 1px solid $color-blueExstraDark;
+
+      li {
+        display: flex;
+        justify-content: flex-start;
+        align-items: flex-start;
+        margin-bottom: 21px;
+        // white-space: nowrap;
+
+        &:last-child {
+            margin-bottom: 0px;
+        }
+
+        input[type="checkbox"] {
+            margin-right: 16px;
+            width: 24px;
+            height: 24px;
+            min-width: 24px;
+            min-height: 24px;
+            border-radius: 4px;
+            border: 1px solid #989898;
+            // white-space: nowrap;
+
+            &:hover {
+                cursor: pointer;
+            }
+        }
+
+        label {
+            font-weight: 500;
+            font-size: 20px;
+            white-space: nowrap;
+            cursor: pointer;
+        }
+      }
+    }
+
+    &:hover .options-list,
+    .options-list:hover {
+      visibility: visible;
+      opacity: 1;
+    }
+
+    :hover .dropdown-header {
+        width: auto;
+    }
+
+    .apply-button {
+        width: 100%;
+        font-size: 20px;
+        font-weight: 400;
+        line-height: 1;
+    }
+  }

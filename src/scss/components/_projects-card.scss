@@ -1,0 +1,262 @@
+.projects-content {
+    width: 100%;
+    display: flex;
+    // flex-direction: column;
+    // justify-content: space-between;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 48px;
+    margin-bottom: 80px;
+}
+
+.projects-card-wrapper {
+    position: relative;
+
+    &-second {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+    }
+}
+
+.projects-card-wrapper-big {
+    width: 600px;
+    height: 460px;
+}
+
+.projects-card-wrapper-small {
+    width: 384px;
+    height: 503px;
+}
+
+.projects-card {
+    position: relative;
+    display: block;
+    color: $color-white;
+    border-radius: 30px;
+    transition: all .3s ease-in-out;
+    overflow: hidden;
+
+    &--big {
+        width: 600px;
+        height: 460px;
+    }
+
+    &--big-first {
+        .projects-card__content {
+            right: 0;
+        }
+
+        video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            transition: all .3s ease-in-out;
+        }
+
+        &:hover {
+            width: 624px;
+            height: 484px;
+
+            .projects-card__first-decor {
+                left: 26px;
+                transition: all .3s ease-in-out;
+            }
+
+            video {
+                object-position: right;
+                transition: all .3s ease-in-out;
+            }
+        }
+    }
+
+    &--big-second {
+        .projects-card__content {
+            left: 0;
+        }
+
+        video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+            transition: all .3s ease-in-out;
+        }
+
+        &:hover {
+            width: 624px;
+            height: 484px;
+            margin-left: -24px; /* Смещение влево */
+            margin-bottom: -24px; /* Смещение вниз */
+            transition: all .3s ease-in-out;
+
+            .projects-card__first-decor {
+                left: -26px;
+                transition: all .3s ease-in-out;
+            }
+
+            video {
+                object-position: left;
+                transition: all .3s ease-in-out;
+            }
+        }
+    }
+
+    &--small {
+        width: 384px;
+        height: 503px;
+
+        video {
+            position: relative;
+            bottom: 70px;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: bottom;
+            transition: all .3s ease-in-out;
+            transform: scale(1.4);
+        }
+
+        .projects-card__content {
+            // width: auto;
+            width: 300px;
+            padding-top: 256px;
+            margin-left: 32px;
+            margin-right: 40px;
+            padding-bottom: 31px;
+
+            .projects-card__content-text {
+
+                h2 {
+                    font-size: 28px;
+                    font-weight: 700;
+                    margin-bottom: 20px;
+                    line-height: 1;
+                }
+
+                p {
+                    font-size: 16px;
+                    font-weight: 300;
+                    margin-bottom: 0px;
+                    line-height: 24px;
+
+                    &:last-child {
+                        margin-bottom: 0px;
+                    }
+                }
+            }
+            .projects-card__content-link-wrap {
+                justify-content: flex-end;
+            }
+        }
+
+        &:hover {
+            width: 408px;
+            height: 529px;
+            transition: all .3s ease-in-out;
+
+            .projects-card__first-decor {
+                top: 26px;
+                transition: all .3s ease-in-out;
+            }
+
+            .projects-card__second-decor {
+                top: 26px;
+                transition: all .3s ease-in-out;
+            }
+        }
+    }
+
+    &__first-decor {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        transition: all .3s ease-in-out;
+    }
+
+    &__second-decor {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        transition: all .3s ease-in-out;
+    }
+
+    &__content {
+        position: absolute;
+        top: 0;
+        width: 270px;
+        height: 100%;
+        padding-top: 60px;
+        margin-left: 48px;
+        margin-right: 48px;
+        padding-bottom: 40px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+        &-text {
+            h2 {
+                font-size: 40px;
+                font-weight: 700;
+                margin-bottom: 72px;
+                line-height: 1;
+            }
+
+            p {
+                font-size: 20px;
+                font-weight: 300;
+                margin-bottom: 26px;
+                line-height: 24px;
+
+                &:last-child {
+                    margin-bottom: 0px;
+                }
+            }
+        }
+
+        &-link-wrap{
+            display: flex;
+            justify-content: flex-start;
+        }
+
+        &-link {
+            width: 224px;
+            display: flex;
+            align-items: center;
+            img {
+                width: 9px;
+                height: 18px;
+                margin-right: 18px;
+                transition: all .3s ease-in-out;
+            }
+            p {
+                font-family: $fontBdIt;
+                font-size: 16px;
+                font-weight: 500;
+                text-transform: uppercase;
+                line-height: 1;
+                color: $color-white;
+            }
+
+            &:hover {
+                img {
+                    margin-right: 38px;
+                    transition: all .3s ease-in-out;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,118 @@
+.header {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 998;
+    overflow: hidden;
+
+    .header-wrap {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        &__logo {
+            position: relative;
+            width: 421.6px;
+            height: 204px;
+            z-index: 9;
+
+            a {
+                .header-logo {
+                    width: 421.6px;
+                    height: 204px;
+                    color: #0e384f;
+                }
+            }
+        }
+
+        &__image {
+            margin-left: auto;
+            position: relative;
+            height: 270px;
+        }
+
+        &__icon {
+            position: absolute;
+            top: 48px;
+            right: 97px;
+        }
+
+        &-colored {
+            align-items: flex-start;
+        }
+    }
+
+    &-colored {
+        background-color: $color-green;
+        position: fixed;
+
+        & .header-wrap__logo {
+            margin-right: 106px;
+        }
+    }
+    &-colored-trainings {
+        background-color: $color-greenExtraLight;
+        position: fixed;
+
+        & .header-wrap__logo {
+            margin-right: 106px;
+        }
+    }
+
+    &-colored-webinars {
+        background-color: $color-green;
+        position: fixed;
+
+        & .header-wrap__logo {
+            margin-right: 106px;
+        }
+    }
+
+    &-colored-video {
+        background-color: $color-red;
+        position: fixed;
+
+        & .header-wrap__logo {
+            margin-right: 106px;
+        }
+    }
+
+    &-colored-articles {
+        background-color: $color-blueDark;
+        position: fixed;
+
+        & .header-wrap__logo {
+            margin-right: 106px;
+        }
+    }
+
+    &-fixed {
+        position: fixed;
+        //width: 421.6px;
+    }
+
+    &-single {
+        width: 421.6px;
+    }
+}
+
+
+
+.breadcrumbs-container-news {
+    position: relative;
+}
+
+.breadcrumbs-news {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 997;
+    width: 100%;
+}
+
+header {
+    z-index: 1;
+}

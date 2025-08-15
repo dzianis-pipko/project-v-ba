@@ -1,0 +1,109 @@
+<%=_.template(require('../templates/header-colored.html'))({
+    title: "Bayer",
+    menu: {},
+    isVisibleLogIn: false,
+    isFixed: false,
+    isTrainings: true,
+    isWebinars: false,
+    isVideo: false,
+    isArticles: false,
+    headerTitle: 'Тренинги',
+}) %>
+
+<%=_.template(require('../templates/menu.html'))({
+    specialLinks: [
+        {title: "Препараты", url: "products.html"},
+        {title: "Аптечное дело", url: "pharmacy.html"},
+    ],
+    spoilerTitle: "Врачебное дело",
+    spoilerLinks: [
+        {title: "Все области", url: "pharmacy.html"},
+        {title: "терапия", url: "pharmacy.html"},
+        {title: "гинекология", url: "pharmacy.html"},
+        {title: "дерматология", url: "pharmacy.html"},
+        {title: "аллергология", url: "pharmacy.html"},
+        {title: "неврология", url: "pharmacy.html"},
+        {title: "ревматология", url: "pharmacy.html"},
+        {title: "травматология", url: "pharmacy.html"},
+        {title: "гастроэнтерология", url: "pharmacy.html"},
+        {title: "проктология", url: "pharmacy.html"},
+    ],
+    mainLinks: [
+        {title: "ОПРОСЫ", url: "post.html"},
+        {title: "Вебинары", url: "webinars.html"},
+        {title: "новости", url: "news.html"},
+        {title: "вопрос-ответ", url: "#"},
+        {title: "Календарь событий", url: "#"},
+    ],
+}) %>
+
+<main class="resources">
+    <%=_.template(require('../templates/full-screen-decor.html'))() %>
+    <section class="dropdown-resources-wrap">
+        <div class="dropdown-wrap dropdown-wrap--mod">
+            <%=_.template(require('../templates/dropdown.html'))({
+                title: "Терапевтические области",
+                buttonText: "Показать",
+                dropdownId: "dropdown-1",
+                list: [
+                    {text: "Терапия"},
+                    {text: "Гинекология"},
+                    {text: "Дерматология"},
+                    {text: "Аллергология"},
+                    {text: "Неврология"},
+                    {text: "Ревматология"},
+                    {text: "Травматология"},
+                    {text: "Гастроэнтерология"},
+                    {text: "Проктология"},
+                ],
+            }) %>
+
+            <%=_.template(require('../templates/dropdown.html'))({
+                title: "Тематика",
+                buttonText: "Готово",
+                dropdownId: "dropdown-2",
+                list: [
+                    {text: "Простуда"},
+                    {text: "Восстановление кожи"},
+                    {text: "Препараты кальция"},
+                    {text: "Геморрой"},
+                    {text: "Изжога"},
+                    {text: "Витамины"},
+                    {text: "Дерматиты"},
+                    {text: "Витамины для беременных"},
+                    {text: "Аллергия"},
+                    {text: "Боль в спине и суставах"},
+                ],
+            }) %>
+
+            <%=_.template(require('../templates/dropdown.html'))({
+                title: "Период",
+                buttonText: "Применить",
+                dropdownId: "dropdown-3",
+                list: [
+                    {text: "за последний месяц"},
+                    {text: "за последние полгода"},
+                    {text: "за год"},
+                    {text: "ранее"},
+                ],
+            }) %>
+
+            <%=_.template(require('../templates/dropdown.html'))({
+                title: "Препараты",
+                buttonText: "Выбрать",
+                dropdownId: "dropdown-4",
+                list: [
+                    {text: "Кальцемин®"},
+                    {text: "Эриус®"},
+                ],
+            }) %>
+        </div>
+    </section>
+    <section>
+        <div class="container container-xl">
+            <%=_.template(require('../templates/areas-cards.html'))() %>
+        </div>
+    </section>
+</main>
+
+<%=_.template(require('../templates/footer.html'))() %>

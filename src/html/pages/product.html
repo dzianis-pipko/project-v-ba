@@ -1,0 +1,55 @@
+<%=_.template(require('../templates/header.html'))({
+    title: "Bayer",
+    menu: {},
+    isVisibleLogIn: false,
+    isFixed: true,
+    isWhite: false,
+    isSingleLogo: false,
+}) %>
+
+<%=_.template(require('../templates/menu.html'))({
+    specialLinks: [
+        {title: "Препараты", url: "products.html"},
+        {title: "Аптечное дело", url: "pharmacy.html"},
+    ],
+    spoilerTitle: "Врачебное дело",
+    spoilerLinks: [
+        {title: "Все области", url: "pharmacy.html"},
+        {title: "терапия", url: "pharmacy.html"},
+        {title: "гинекология", url: "pharmacy.html"},
+        {title: "дерматология", url: "pharmacy.html"},
+        {title: "аллергология", url: "pharmacy.html"},
+        {title: "неврология", url: "pharmacy.html"},
+        {title: "ревматология", url: "pharmacy.html"},
+        {title: "травматология", url: "pharmacy.html"},
+        {title: "гастроэнтерология", url: "pharmacy.html"},
+        {title: "проктология", url: "pharmacy.html"},
+    ],
+    mainLinks: [
+        {title: "ОПРОСЫ", url: "post.html"},
+        {title: "Вебинары", url: "webinars.html"},
+        {title: "новости", url: "news.html"},
+        {title: "вопрос-ответ", url: "#"},
+        {title: "Календарь событий", url: "#"},
+    ],
+}) %>
+
+<main class="product">
+    <%=_.template(require('../templates/full-screen-decor.html'))() %>
+    <%=_.template(require('../templates/breadcrumbs.html'))({
+        list: [
+            {url: '/', title: 'Главная'},
+        ],
+        target: 'Препараты',
+    }) %>
+    <section class="product-section">
+        <div class="container product-container">
+            <div class="product-wrap">
+                <%=_.template(require('../templates/product/product-left.html'))() %>
+                <%=_.template(require('../templates/product/product-right.html'))() %>
+            </div>
+        </div>
+    </section>
+</main>
+
+<%=_.template(require('../templates/footer.html'))() %>

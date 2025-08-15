@@ -1,0 +1,110 @@
+.link {
+    display: block;
+    text-decoration: none;
+    width: fit-content;
+    white-space: nowrap;
+    padding-top: 33px;
+    padding-bottom: 37px;
+    padding-left: 36px;
+    padding-right: 36px;
+    border-radius: 7px;
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: 0.5px;
+    background: $color-blueDark-button;
+    color: $color-white;
+    // user-select: none;
+    text-align: center;
+    transition: background-color .3s ease-in-out;
+    cursor: pointer;
+  
+    &:hover {
+      background: $color-blueDark-button-hover;
+    }
+  
+    &:active {
+      background: $color-blueDark-button-hover;
+    }
+
+    &--webinars {
+      background-color: transparent;
+      color: $color-lightRed;
+
+      &:hover {
+        color: $color-red;
+        background-color: transparent;
+      }
+    }
+}
+
+.link-slider {
+    padding-top: 29px;
+    padding-bottom: 29px;
+    padding-left: 47px;
+    padding-right: 38px;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 8px;
+    border: 2px solid $color-blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+
+    &__text {
+        color: $color-blue;
+        font-weight: 400;
+        margin-right: 23px;
+        font-size: 22px;
+        padding: 0;
+        text-transform: uppercase;
+        // letter-spacing: 0.5px;
+    }
+    &__icon {
+        width: 9px;
+        height: 18px;
+    }
+
+    &:hover {
+        background: $color-white;
+      }
+    
+    &:active {
+        background: $color-white;
+    }
+}
+
+.link-Cookies-first {
+  width: 374px;
+  height: 68px;
+  background-color: $color-eggplant;
+  font-family: $fontWorldRoman;
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: .1px;
+  white-space: pre-wrap;
+  padding-top: 11px;
+}
+
+.link-Cookies-second {
+  width: 374px;
+  height: 68px;
+  font-family: $fontWorldRoman;
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: .1px;
+  white-space: pre-wrap;
+  padding-top: 11px;
+}
+
+.link-Cookies-third {
+  width: 374px;
+  height: 68px;
+  font-family: $fontWorldRoman;
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: .1px;
+  color: #3591DE;
+  white-space: pre-wrap;
+  padding-top: 11px;
+}

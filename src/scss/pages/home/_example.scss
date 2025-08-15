@@ -1,0 +1,48 @@
+.example {
+  // 1. Личные стили блока
+  width: 100%;
+
+  // 2. Медиа-стили блока
+  @include media-down(sm) {
+  }
+
+  // 3. Стили псевдоэлементов блока
+  &:before {
+  }
+
+  // 4. Стили дочерних элементов
+  &__wrapper {
+  }
+
+  // 5. Внешние стили дочерних элементов микса
+  &__list {
+    margin-top: 10px;
+  }
+}
+
+.example-list {
+  // Личные стили блока
+  display: flex;
+
+  // Внешние стили дочерних элементов микса
+  &__item {
+    margin-right: 10px;
+  }
+}
+
+.example-item {
+  // Личные стили блока
+  display: block;
+
+  &__text {
+  }
+
+  &__img {
+  }
+}
+
+.hi {
+  color: $color-gray;
+  font-size: 64px;
+  font-weight: 300;
+}

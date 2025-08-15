@@ -1,0 +1,42 @@
+<nav class="menu">
+    <div class="menu-open-wrap">
+        <img class="menu-open" src="img/icon/arrowLeftMenu.svg" alt="menuopen">
+    </div>
+    <div class="menu-container">
+        <div class="logo-wrap">
+            <a href="/">
+                <img class="menu-logo" src="img/icon/logo-second.svg" alt="logo">
+            </a>
+        </div>
+        <div class="menu-container__wrap">
+            <div class="menu-nav">
+                <ul class="menu-nav__container">
+                    <% for (var i = 0; i < specialLinks.length; i++) { %>
+                        <li class="menu-nav__container-item">
+                            <a href="<%= specialLinks[i].url %>" class="menu-nav__link"><%= specialLinks[i].title %></a>
+                        </li>
+                    <% } %>
+                    <li class="menu-nav__container-item accordion">
+                        <a class="accordion-header-link" href="#"><%= spoilerTitle %></a>
+                        <img class="accordion-header-icon" src="img/icon/plus.svg" alt="plus">
+                        <ul class="accordion-content">
+                            <% for (var i = 0; i < spoilerLinks.length; i++) { %>
+                                <li><a class="accordion-content-link" href="<%= spoilerLinks[i].url %>"><%= spoilerLinks[i].title %></a></li>
+                            <% } %>
+                        </ul>
+                    </li>
+                </ul>
+                <ul class="menu-nav__defoult">
+                    <% for (var i = 0; i < mainLinks.length; i++) { %>
+                        <li class="menu-nav__defoult-item">
+                            <a href="<%= mainLinks[i].url %>" class="menu-nav__link"><%= mainLinks[i].title %></a>
+                        </li>
+                    <% } %>    
+                </ul>
+            </div>
+        </div>
+        <div class="menu-close-wrap">
+            <img class="menu-close" src="img/icon/arrowLeftMenu.svg" alt="menuclose">
+        </div>
+    </div>
+</nav>

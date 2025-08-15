@@ -1,0 +1,79 @@
+// LIBS
+@import "~swiper/swiper-bundle.css";
+
+// SPECIFICATION
+@import "spec/variables";
+@import "spec/mixins";
+@import "spec/fonts";
+@import "spec/global";
+@import "spec/visually-hidden";
+
+// COMPONENTS
+@import "components/container";
+@import "components/profile-card";
+@import "components/header";
+@import "components/footer";
+@import "components/menu";
+@import "components/breadcrumbs";
+@import "components/full-screen-decor";
+@import "components/areas-cards";
+@import "components/illustration";
+@import "components/btn";
+@import "components/link";
+@import "components/dropdown";
+@import "components/product-left";
+@import "components/product-right";
+@import "components/products-header";
+@import "components/left-or-right";
+@import "components/products-cards";
+@import "components/image-picker";
+@import "components/webinars-card";
+@import "components/webinars-select";
+@import "components/modal";
+@import "components/new-card";
+@import "components/projects-card";
+@import "components/loader";
+@import "components/cropper";
+
+// HOMEPAGE
+@import "pages/home/example";
+@import "pages/home/main";
+
+// NEWS
+@import "pages/news/news";
+
+//PRODUCTS
+@import "pages/products/products";
+
+//PROFILE
+@import "pages/profile/certificate";
+
+//PRODUCT
+@import "pages/product/product";
+
+//PHARMACY
+@import "pages/pharmacy/pharmacy";
+
+//POST
+@import "pages/post/post";
+
+//WEBINARS
+@import "pages/webinars/webinars";
+
+//resources
+@import "pages/resources/resources";
+
+//404
+@import "pages/404/404";
+
+// projects
+@import "pages/projects/projects";
+
+// project
+@import "pages/project/project";
+
+//CALENDAR
+@import "pages/calendar/calendar";
+
+// cookies
+@import "pages/cookies/cookies";

@@ -1,0 +1,360 @@
+// .profile-container {
+//   max-width: 1178px;
+//   padding-left: 58px;
+// }
+
+.profile-card {
+  // width: 100%;
+  max-width: 1178px;
+  margin-top: 50px;
+  box-shadow: 0 1px 24px rgba(0, 0, 0, 0.04);
+  color: #000;
+  border-radius: 8px;
+  overflow: hidden;
+
+  &__header {
+    background: white;
+    padding: 50px;
+    display: flex;
+    gap: 20px;
+    justify-content: start;
+    align-items: center;
+  }
+
+  &__image {
+    position: relative;
+    cursor: pointer;
+
+    &__hover {
+      display: none;
+      position: absolute;
+      border-radius: 0 0 50px 50px;
+      z-index: 7;
+      height: 48px;
+      width: 96px;
+      bottom: 0;
+      background: #C6C6C670;
+
+      img {
+        position: relative;
+        top: 9.1px;
+        left: 50%;
+        width: 28px;
+        height: 24px;
+        transform: translateX(-50%);
+      }
+
+    }
+
+    &>img{
+      width: 96px;
+      height: 96px;
+    }
+  }
+
+  &__image:hover .profile-card__image__hover {
+    display: block;
+  }
+
+  &__status-icon {
+    position: absolute;
+    z-index: 7;
+    bottom: 5px;
+    right: 8px;
+    height: 16px;
+    width: 16px;
+    background: #4FCDC5;
+    border-radius: 10px;
+  }
+
+  &__text {
+    font-size: 28px;
+    font-weight: 400;
+    text-align: center;
+  }
+
+  &__description {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  &__name h1 {
+    font-size: 35px;
+    font-weight: bold;
+    line-height: 40px;
+    color: #18384F;
+  }
+
+  &__status p {
+    font-size: 22px;
+    color: #4FCDC5;
+    margin: 0;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background: #F9F9F9;
+    padding: 50px;
+  }
+
+  &__horizontal {
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+    width: 100%;
+  }
+
+  &__vertical {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 70%;
+  }
+
+  &__vertical {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  &__block-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #18384F;
+  }
+
+  &__content-left,
+  &__content-right {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  &__contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    max-width: 380px;
+    padding-bottom: 77px;
+  }
+
+  &__contacts .profile-card__block-title {
+    padding-bottom: 14px;
+  }
+
+  &__webinars .profile-card__block-title {
+    padding-bottom: 7px;
+  }
+
+  &__contact-item {
+    border-bottom: 1px solid #C6C6C6;
+    padding-bottom: 32px;
+
+    &__title {
+      font-size: 14px;
+      color: #C6C6C6;
+      text-transform: uppercase;
+      font-weight: bold;
+      letter-spacing: .5px;
+    }
+
+    &__contact {
+      font-size: 20px;
+      color: #18384F;
+    }
+  }
+
+  &__webinars {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    min-width: 674px;
+  }
+
+  &__webinar-item {
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    align-items: center;
+    background: white;
+    gap: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+
+    &__description {
+      font-size: 18px;
+      color: #18384F;
+    }
+
+    &__score {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    &__score h2 {
+      font-size: 40px;
+      line-height: 44px;
+      color: #39BFB6;
+      font-weight: bold;
+    }
+
+    &__score p {
+      font-size: 18px;
+      color: #18384F;
+    }
+  }
+
+  &__score-card {
+    display: flex;
+    height: 179px;
+    width: 100%;
+    min-width: 371px;
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+
+    &__full {
+      max-width: 674px;
+      min-width: 674px;
+    }
+
+    &__title {
+      background: #F4F3F2;
+      display: flex;
+      justify-content: start;
+      align-items: center;
+      padding: 0 30px;
+      padding-right: 33px;
+      color: #18384F;
+      flex-shrink: 2;
+      flex-grow: 0;
+      width: 100%;
+
+      &_full {
+        width: 100%;
+        gap: 20px;
+      }
+    }
+
+    &__score {
+      background: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      // padding: 0 30px;
+      padding: 17px;
+      flex-grow: 2;
+      flex-shrink: 0;
+      min-width: 175px;
+
+      &-full{
+        min-width: 160px;
+      }
+    }
+
+    &__score h2 { 
+      font-size: 60px;
+      line-height: 64px;
+      color: #39BFB6;
+      font-weight: bold;
+    }
+
+    &__score p {
+      font-size: 18px;
+      color: #18384F;
+    }
+
+    &__score a {
+      color: #3591DE;
+      text-decoration: underline;
+      font-size: 22px;
+    }
+  }
+
+  &__image-ai {
+
+    &__request {
+      background: white;
+      padding: 34px 50px;
+      display: flex;
+      gap: 20px;
+      justify-content: start;
+      align-items: center;
+      border-radius: 8px;
+    }
+
+    &__request .profile-card__horizontal {
+      align-items: flex-end;
+    }
+
+    &__title {
+      color: #00617F;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    &__text {
+      font-size: 28px;
+      font-weight: lighter;
+
+      textarea {
+        color: #000;
+        font-size: 28px;
+        font-weight: lighter;
+        height: auto;
+        resize: vertical;
+        min-height: 70px;
+      }
+    }
+
+    &__item {
+      width: 25%;
+      max-width: 248px;
+      height: 296px;
+      border-radius: 16px;
+      background: #E4E4E4;
+      position: relative;
+      overflow: hidden;
+
+      input {
+        display: none;
+      }
+
+      .prompt-image {
+        width: 100%;
+      }
+    }
+
+    &__selected {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      display: none;
+    }
+
+    &__selected.active{
+      display: block;
+    }
+
+    &__create-btn {
+      white-space: nowrap;
+      // margin: 0 auto;
+      // width: 300px;
+      // height: 80px;
+      width: 270px;
+      height: 72px;
+      color: white;
+      text-align: center;
+      background: #3591DE;
+      font-size: 24px;
+      border-radius: 5px;
+    }
+  }
+}

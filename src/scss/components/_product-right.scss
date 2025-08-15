@@ -1,0 +1,207 @@
+.product-right {
+    position: relative;
+    // width: 636px;
+    margin-left: 56px;
+    // display: flex;
+    // flex-direction: column;
+    // align-items: center;
+    
+
+    // &__complex-link-wrap {
+    //     display: block;
+    //     margin: 0 auto;
+    //     cursor: pointer;
+    //     margin-bottom: 30px;
+    // }
+    &__complex-wrap {
+        background-color: $color-whiteLightSecod;
+        border-radius: 8px;
+        width: 588px;
+        height: 128px;
+        padding-left: 24px;
+        // padding-right: 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 0 auto;
+        // min-width: 0;
+        position: relative;
+    }
+    &__complex-info {
+        background-color: $color-blueDark;
+        border-radius: 8px;
+        width: 280px;
+        height: 80px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        // margin-right: 42px;
+        p { 
+            font-weight: 400;
+            font-size: 18px;
+            color: $color-white;
+            // letter-spacing: 23px;
+            // word-spacing: 5px;
+        }
+    }
+
+    &__download {
+        cursor: pointer;
+    }
+    &__download-wrap {
+        display: flex;
+        align-items: center;
+
+    }
+    &__download-icon {
+        width: 31.85px;
+        height: 40px;
+        margin-right: 5.7px;
+    }
+    &__download-text {
+        font-weight: 500;
+        font-size: 18px;
+        color: $color-blueDark;
+        text-decoration: underline;
+    }
+}
+
+.product-slider {
+    position: relative;
+    width: 100%;
+    height: 526px;
+    .product-slider-wrapper {
+        width: 100%;
+        height: 100%;
+        
+        .product-swiper-slide {
+            width: 100%;
+            height: 100%;
+            background-color: transparent;
+            opacity: 0; 
+            transition: opacity 0.3s ease-in-out; 
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                object-position: center;
+            }
+        }
+        .swiper-slide-active {
+            opacity: 1; 
+        }
+    }
+    .swiper-pagination-product {
+        position: absolute;
+        bottom: 0px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+        align-items: center;
+
+        .swiper-pagination-bullet {
+            width: 20px; 
+            height: 20px; 
+            background-color: transparent; 
+            border: 2px solid $color-grayExtraLight;
+        }
+          
+        .swiper-pagination-bullet-active {
+            background-color: $color-grayExtraLight; 
+        }
+    }
+
+    .product-prev-button {
+        position: absolute;
+        top: 50%;
+        left: 0;
+        transform: translateY(-50%);
+        cursor: pointer;
+        z-index: 999;
+        width: 48px;
+        height: 48px;
+        background-color: $color-grayExtraLight;
+        border-radius: 50%;
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+
+        img {
+            width: 10.73px;
+            height: 21.46px;
+            margin-left: 17px;
+        }
+    }
+    .product-next-button {
+        position: absolute;
+        top: 50%;
+        right: 0;
+        transform: translateY(-50%);
+        cursor: pointer;
+        z-index: 999;
+        width: 48px;
+        height: 48px;
+        background-color: $color-grayExtraLight;
+        border-radius: 50%;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+
+        img {
+            width: 10.73px;
+            height: 21.46px;
+            margin-right: 17px;
+        }
+    }
+}
+
+.complex-slider-wrapper {
+    position: relative;
+    min-width: 0;
+    z-index: 1;
+}
+
+.complex-slider {   
+    width: 202px;
+    height: 80px;
+    margin-right: 40px;
+    margin-left: 42px;
+    
+    
+    .complex-slider__wrap {
+        display: flex;
+        align-items: center;
+        width: 100%;
+    }
+
+    .complex-slider__item {
+        width: 91px;
+        height: 80px;
+        display: flex;
+        justify-content: center;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            object-position: center;
+        }
+    }
+}
+
+.complex-slider-next-button {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    z-index: 999;
+
+    img {
+        width: 16px;
+        height: 12px;
+    }
+}

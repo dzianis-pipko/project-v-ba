@@ -1,0 +1,125 @@
+.webinars__container {
+    // padding-top: 64px;
+}
+.webinars{
+    margin-top: 310px;
+
+    &--sticky {
+        margin-top: 270px;
+    }
+
+ &__cards{
+    display: flex;
+    column-gap: 32px;
+    row-gap: 32px;
+    //  padding-bottom: 80px;
+    padding-bottom: 76px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+  &--center {
+//    justify-content: center;
+justify-content: space-between;
+  }
+ }
+
+ &__intro {
+  position: relative;
+
+  & h1 {
+   font-size: 40px;
+   font-weight: bold;
+   color: $color-lightRed;
+   margin-bottom: 12px;
+  }
+ }
+
+ &__introSecond {
+    position: relative;
+
+    & h2 {
+     font-size: 40px;
+     font-weight: bold;
+     margin-bottom: 32px;
+    }
+   }
+
+ &__outro {
+  position: relative;
+
+  & h2 {
+   font-size: 40px;
+   font-weight: bold;
+   margin-bottom: 19px;
+  }
+
+  &-filters {
+   display: flex;
+   column-gap: 32px;
+   margin-bottom: 32px;
+
+
+   &--center {
+    justify-content: center;
+   }
+  }
+ }
+
+ &__pagination {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 64px;
+
+  & span {
+   color: $color-brilliantBlue;
+   font-size: 18px;
+   margin-right: 35px;
+  }
+
+  &-button {
+   padding: 11px 25px 18px 30px;
+   color: $color-white;
+   background-color: $color-deepBlue;
+   font-size: 20px;
+
+   &--next{
+    position: relative;
+    padding: 11px 35px 18px 30px;
+    background-color: $color-brilliantBlue;
+
+    &::after {
+     position: absolute;
+     background-color: $color-deepBlue;
+     clip-path: polygon( 50.60% 0.00%, 99.60% 0.00%, 100% 10.00%, 100% 90.00%, 100% 99.20%, 10.00% 100%, 0.00% 100%, 0.00% 98.20% );
+     content: "";
+     top: 0px;
+     right: 0px;
+     width: 37px;
+     height: 100%;
+    }
+   }
+  }
+
+  &-controls {
+   display: flex;
+   column-gap: 24px;
+  }
+
+
+ }
+
+
+
+}
+
+.video-audio{
+    // margin-top: 270px;
+    margin-top: 334px;
+}
+
+.news-content{
+    margin-top: 50px;
+
+}

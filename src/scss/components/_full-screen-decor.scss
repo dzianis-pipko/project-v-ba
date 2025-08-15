@@ -1,0 +1,146 @@
+.full-screen-decor {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background-color: $color-extraLightGray;
+
+    &:hover .full-screen-decor-wrap{
+        .big-line-blue {
+            left: 8vh;
+            transform:  scaleY(1.5) translateX(-18px) rotate(10deg);
+            transition: all .4s ease-in-out 0.5s;
+            position: fixed
+        }
+
+        .big-bg-blue {
+            right: -94vh;
+            // transform: scaleX(1.2);
+            transition: all .4s ease-in-out 0.5s;
+            position: fixed
+        }
+
+        .big-line-green {
+            right: -23vh;
+            transform: translateX(35px) scaleY(1.5) rotate(15deg);
+            transition: all .4s ease-in-out 0.5s;
+            position: fixed
+        }
+    }
+
+    &:hover .full-screen-decor-wrap .group-line-wrap-global .group-line-wrap {
+        .group-line-second {
+            left: 30px;
+            transition: all .4s ease-in-out 0.5s;
+        }
+        .group-line-third {
+            left: 67px;
+            transition: all .4s ease-in-out 0.5s;
+        }
+        .group-line-fourth {
+            right: -40px;
+            transition: all .4s ease-in-out 0.5s;
+        }
+    }
+
+    .full-screen-decor-wrap {
+        width: 100%;
+        // height: 100vh;
+        height: 100%;
+        position: relative;
+        // overflow: hidden;
+
+        .big-line-blue {
+            position: absolute;
+            // left: 8vw;
+            // left: 170px;
+            left: 8vh;
+            bottom: 0px;
+            height: 100vh;
+            // width: 440px;
+            // height: 100%;
+            transform: scaleY(1) rotate(0deg);
+            transition: all .3s ease-in-out 0.5s;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .big-bg-blue {
+            position: absolute;
+            // right: -55vw;
+            // right: -1100px;
+            // right: -55vh;
+            right: -100vh;
+            // top: 0px;
+            bottom: 0px;
+            height: 100vh;
+            // width: 1423px;
+            // height: 100%;
+            transform: rotate(0deg) scaleY(1);
+            transition: all .3s ease-in-out 0.5s;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .big-line-green {
+            position: absolute;
+            // right: -13vw;
+            // right: -250px;
+            right: -23vh;
+            top: 0px;
+            bottom: 0px;
+            // width: 372px;
+            // height: 100%;
+            height: 100vh;
+            transform: rotate(0deg) scaleY(1);
+            transition: all .3s ease-in-out 0.5s;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .group-line-wrap-global {
+            width: 196.97px;
+            // width: 10.25vw;
+            height: 53.2px;
+            // height: 2.68vh;
+            position: absolute;
+            top: -25px;
+            right: 0;
+            
+            .group-line-wrap {
+                width: 100%;
+                height: 100%;
+                position: relative;
+                overflow: hidden;
+
+                .group-line-first {
+                    position: absolute;
+                    left: 0;
+                    top: 0;
+                    bottom: 0;
+                    transition: all .3s ease-in-out 0.5s;
+                }
+                .group-line-second {
+                    position: absolute;
+                    left: 20px;
+                    top: 0;
+                    bottom: 0;
+                    transition: all .3s ease-in-out 0.5s;
+                }
+                .group-line-third {
+                    position: absolute;
+                    left: 47px;
+                    top: 0;
+                    bottom: 0;
+                    transition: all .3s ease-in-out 0.5s;
+                }
+                .group-line-fourth {
+                    position: absolute;
+                    right: 0;
+                    top: 0;
+                    bottom: 0;
+                    transition: all .3s ease-in-out 0.5s;
+                }
+            }
+        }
+    }
+}

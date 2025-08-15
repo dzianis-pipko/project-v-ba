@@ -1,0 +1,124 @@
+<%=_.template(require('../templates/header-colored.html'))({
+ title: "Bayer",
+ menu: {},
+ isVisibleLogIn: false,
+ isFixed: false,
+ isTrainings: false,
+ isWebinars: false,
+ isVideo: true,
+ isArticles: false,
+ headerTitle: 'Вебинары',
+}) %>
+
+<%=_.template(require('../templates/menu.html'))({
+specialLinks: [
+    {title: "Вебинары", url: "products.html"},
+    {title: "Аптечное дело", url: "pharmacy.html"},
+],
+spoilerTitle: "Врачебное дело",
+spoilerLinks: [
+    {title: "Все области", url: "#"},
+    {title: "терапия", url: "therapy.html"},
+    {title: "гинекология", url: "gynecology.html"},
+    {title: "дерматология", url: "#"},
+    {title: "аллергология", url: "#"},
+    {title: "неврология", url: "#"},
+    {title: "ревматология", url: "#"},
+    {title: "травматология", url: "#"},
+    {title: "гастроэнтерология", url: "#"},
+    {title: "проктология", url: "#"},
+],
+mainLinks: [
+    {title: "ОПРОСЫ", url: "post.html"},
+    {title: "Вебинары", url: "webinars.html"},
+    {title: "новости", url: "news.html"},
+    {title: "вопрос-ответ", url: "#"},
+    {title: "Календарь событий", url: "#"},
+],
+}) %>
+
+<main>
+   <%=_.template(require('../templates/full-screen-decor.html'))() %>
+   <section class="webinars">
+      <div class="webinars__container container container-xl">
+         <div class="webinars__intro">
+            <h1>Прямой эфир</h1>
+         </div>
+         <div class="webinars__cards">
+            <% for (let i = 0; i < 2; i++) { %>
+               <%= _.template(require('../templates/webinars/webinars-card.html'))() %>
+            <% } %>
+         </div>
+         <div class="webinars__introSecond">
+            <h2>Архивные записи</h2>
+          </div>
+      </div>
+      <div class="dropdown-wrap dropdown-wrap--mod">
+         <%=_.template(require('../templates/dropdown.html'))({
+             title: "Терапевтические области",
+             buttonText: "Показать",
+             dropdownId: "dropdown-1",
+             list: [
+                 {text: "Терапия"},
+                 {text: "Гинекология"},
+                 {text: "Дерматология"},
+                 {text: "Аллергология"},
+                 {text: "Неврология"},
+                 {text: "Ревматология"},
+                 {text: "Травматология"},
+                 {text: "Гастроэнтерология"},
+                 {text: "Проктология"},
+             ],
+         }) %>
+
+         <%=_.template(require('../templates/dropdown.html'))({
+             title: "Тематика",
+             buttonText: "Готово",
+             dropdownId: "dropdown-2",
+             list: [
+                 {text: "Простуда"},
+                 {text: "Восстановление кожи"},
+                 {text: "Препараты кальция"},
+                 {text: "Геморрой"},
+                 {text: "Изжога"},
+                 {text: "Витамины"},
+                 {text: "Дерматиты"},
+                 {text: "Витамины для беременных"},
+                 {text: "Аллергия"},
+                 {text: "Боль в спине и суставах"},
+             ],
+         }) %>
+
+         <%=_.template(require('../templates/dropdown.html'))({
+             title: "Период",
+             buttonText: "Применить",
+             dropdownId: "dropdown-3",
+             list: [
+                 {text: "за последний месяц"},
+                 {text: "за последние полгода"},
+                 {text: "за год"},
+                 {text: "ранее"},
+             ],
+         }) %>
+
+         <%=_.template(require('../templates/dropdown.html'))({
+             title: "Препараты",
+             buttonText: "Выбрать",
+             dropdownId: "dropdown-4",
+             list: [
+                 {text: "Кальцемин®"},
+                 {text: "Эриус®"},
+             ],
+         }) %>
+     </div>
+     <div class="webinars__container container container-xl">
+         <div class="webinars__cards">
+            <% for (let i = 0; i < 4; i++) { %>
+               <%= _.template(require('../templates/webinars/webinars-card.html'))() %>
+            <% } %>
+         </div>
+      </div>
+   </section>
+</main>
+
+<%=_.template(require('../templates/footer.html'))() %>

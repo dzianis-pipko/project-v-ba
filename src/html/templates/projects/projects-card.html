@@ -1,0 +1,34 @@
+<div class="projects-content">
+    <% for (var i = 0; i < lists.length; i++) { %>
+        <div class="projects-card-wrapper <%= lists[i].projectsCardWrapper %>">
+            <div class="projects-card-wrapper-second">
+                <a href="<%= lists[i].targetLink %>" class="projects-card projects-card--big <%= lists[i].modClass %>">
+                    
+                    <video muted loop class="projects-card__video" >
+                        <source src="<%= lists[i].srcBgVideo %>" type="video/mp4">
+                    </video>
+
+                    <div class="projects-card__first-decor" style="background-image: url('<%= lists[i].srcFirstDecor %>');"></div>
+
+                    <div class="projects-card__second-decor" style="background-image: url('<%= lists[i].srcSecondDecor %>');"></div>
+
+                    <div class="projects-card__content">
+                        <div class="projects-card__content-text">
+                            <h2><%= lists[i].title %></h2>
+                            <p><%= lists[i].desc %></p>
+                            
+                        </div>
+
+                        <div class="projects-card__content-link-wrap">
+                            <div class="projects-card__content-link">
+                                <img src="img/icon/products-read-more.svg" alt="arrow">
+                                <p>Читать полностью</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    <% } %>
+</div>
+

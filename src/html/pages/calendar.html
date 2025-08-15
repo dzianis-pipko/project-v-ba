@@ -1,0 +1,166 @@
+<%=_.template(require('../templates/header.html'))({
+    title: "Bayer",
+    menu: {},
+    isVisibleLogIn: false,
+    isFixed: true,
+    isWhite: false,
+    isSingleLogo: false,
+}) %>
+
+<%=_.template(require('../templates/menu.html'))({
+   specialLinks: [
+       {title: "Препараты", url: "products.html"},
+       {title: "Аптечное дело", url: "pharmacy.html"},
+   ],
+   spoilerTitle: "Врачебное дело",
+   spoilerLinks: [
+        {title: "Все области", url: "pharmacy.html"},
+        {title: "терапия", url: "pharmacy.html"},
+        {title: "гинекология", url: "pharmacy.html"},
+        {title: "дерматология", url: "pharmacy.html"},
+        {title: "аллергология", url: "pharmacy.html"},
+        {title: "неврология", url: "pharmacy.html"},
+        {title: "ревматология", url: "pharmacy.html"},
+        {title: "травматология", url: "pharmacy.html"},
+        {title: "гастроэнтерология", url: "pharmacy.html"},
+        {title: "проктология", url: "pharmacy.html"},
+    ],
+   mainLinks: [
+        {title: "ОПРОСЫ", url: "post_first.html"},
+        {title: "Вебинары", url: "webinars.html"},
+        {title: "новости", url: "post.html"},
+        {title: "вопрос-ответ", url: "#"},
+        {title: "Календарь событий", url: "#"},
+    ],
+}) %>
+
+<main class="calendarm ">
+    <%=_.template(require('../templates/full-screen-decor.html'))() %>
+    <%=_.template(require('../templates/breadcrumbs.html'))({
+        list: [
+            {url: '/', title: 'Главная'},
+        ],
+        target: 'post',
+    }) %>
+    <section class="section_calendar">
+      <div class="modal_click_btn">
+          <input type="checkbox" id="openModal">
+                <label for="openModal">
+                  <img src="img/icon/pdf-icon.svg" alt="icon">
+                </label>
+
+                <div class="modalDialog fix">
+                    <div class="modalDiv" >
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <label for="openModal" title="Close" class="close"><img src="img/icon/exit.png" alt="icon" class="icon"></label>
+                            </div>
+                            <div class="modal-body">
+                                <div class="calendar" id="calendar-app">
+                                    <div class="cview__month">
+                                        <span class="day-view-date" id="day-view1-date"></span>
+                                    </div>
+
+                                    <div class="cview__month" id="monthSwitch">
+                                        <span class="cview__month-current" id="calendar-month">May</span>
+                                        <div class="prev_next_icons" style="margin-right: 60px;">
+                                            <span class="cview__month-last" id="calendar-month-last">
+                                              <div>
+                                                <img class="back-icon" src="img/icon/calendar_arrow.png" width="32" >
+                                              </div>
+                                            </span>
+                                            <span class="cview__month-next" id="calendar-month-next">
+                                              <div>
+                                                <img class="back-icon" src="img/icon/calendar_arrow.png" width="32">
+                                              </div>
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="cview__month inactive" id="yearSwitch">
+                                        <span class="cview__month-current" id="calendar-month2">May</span>
+                                        <div class="prev_next_icons" style="margin-right: 60px;">
+                                            <span class="cview__month-last" id="calendar-year-last">
+                                              <div>
+                                                <img class="back-icon" src="img/icon/calendar_arrow.png" width="32" >
+                                              </div>
+                                            </span>
+                                            <span class="cview__month-next" id="calendar-year-next">
+                                              <div>
+                                                <img class="back-icon" src="img/icon/calendar_arrow.png" width="32">
+                                              </div>
+                                            </span>
+                                        </div>
+                                    </div>
+
+                                    <div class="calendar--view" id="calendar-view">
+                                        <div class="calendar_inner" id="inactive_days">
+                                          <div class="cview__header">Пн</div>
+                                          <div class="cview__header">Вт</div>
+                                          <div class="cview__header">Ср</div>
+                                          <div class="cview__header">Чт</div>
+                                          <div class="cview__header">Пт</div>
+                                          <div class="cview__header">Сб</div>
+                                          <div class="cview__header">Вс</div>
+                                          <div class="calendar--view1" id="dates">
+                                              <!-- <div class="previous"></div> -->
+                                          </div>
+
+                                        </div>
+                                        <div class="calendar_inner_month" id="active_month">
+                                            <!-- <span class="cview__month-current" id="calendar-month">May</span> -->
+
+                                            <div class="calendar--view1-month" id="dates-months">
+                                                <!-- <div class="previous"></div> -->
+                                            </div>
+  
+                                          </div>
+                                    </div>
+                                </div>
+                            <div class="calendar1" id="calendar-app">
+                                <div class="calendar--day-view1 calendar--day-view-active" id="day-view1">
+                                    <div class="day-view-content">
+                                        <div id="day-events-list" class="events">
+                                            <div class="text">
+                                              <h3>Конференция «Остеоартрит-платформа для дискуссии»</h3>
+                                              <p>Лила А.М.</p>
+                                              <p>Васильева А. Н.</p>
+                                              <p>Лукинов Э. А.</p>
+                                            </div>
+                                            <div class="btn_more">
+                                                <div class="text_big"><h1>10-12</h1> <p>февраля</p></div>
+                                                <div class="button"><a href="#">Подробнее</a></div>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                                <div class="calendar--day-view1 calendar--day-view-active" style="margin-bottom: 0;" id="day-view1">
+                                    <div class="day-view-content">
+                                        <div id="day-events-list" class="events">
+                                              <div class="text">
+                                                  <h3>Вебинар «Дерматологические заболевания: коморбидность и дифференциальная диагностика»</h3>
+                                                  <p>Львов А. Н.</p>
+
+                                              </div>
+                                              <div class="btn_more">
+                                                  <div class="text_big"><h1>10</h1> <p>февраля</p></div>
+                                                  <div class="button"><a href="#">Подробнее</a></div>
+                                              </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+
+
+    </section>
+
+</main>
+
+
+<%=_.template(require('../templates/footer.html'))() %>

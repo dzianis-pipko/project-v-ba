@@ -1,0 +1,100 @@
+.left-or-right-wrap {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 56px;
+}
+
+.left-or-right-buttons {
+    width: 140px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+
+    .left-or-right-buttons-line {
+        position: relative;
+        width: 70px;
+        height: 60px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        // border: 1px solid $color-gray;
+        transition: all .3s ease-in-out;
+
+        &__icon {
+            width: 26px;
+            height: 26px;
+            margin-right: 11px;
+        }
+
+        &__arrow {
+            width: 7px;
+            height: 15.53px;
+        }
+
+        &:last-child .left-or-right-buttons-line__icon {
+            margin-right: 0px;
+            margin-left: 11px;
+        }
+
+        .left-or-right-overlay {
+            display: block;
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            background-color: rgba(228,228,228, 0.7);
+            // background-color: $color-white;
+            pointer-events: none;
+            transition: all .3s ease-in-out;
+        }
+    }
+    .left-or-right-buttons-lineSecond {
+        position: relative;
+        width: 70px;
+        height: 60px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: all .3s ease-in-out;
+        // border: 1px solid $color-gray;
+
+        &__icon {
+            width: 26px;
+            height: 26px;
+            margin-right: 11px;
+        }
+
+        &__arrow {
+            width: 7px;
+            height: 15.53px;
+        }
+
+        &:last-child .left-or-right-buttons-lineSecond__icon {
+            margin-right: 0px;
+            margin-left: 11px;
+        }
+
+        .left-or-right-overlay {
+            display: block;
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            background-color: rgba(228,228,228, 0.7);
+            pointer-events: none;
+            transition: all .3s ease-in-out;
+        }
+    }
+}
+
+.left-or-right-buttons .left-or-right-buttons-active {
+    border: 1px solid $color-gray;
+    transition: all .3s ease-in-out;
+    .left-or-right-overlay {
+        display: none;
+        transition: all .3s ease-in-out;
+    }
+}

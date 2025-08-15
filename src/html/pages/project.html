@@ -1,0 +1,106 @@
+<%=_.template(require('../templates/header.html'))({
+     title: "Bayer",
+     menu: {},
+     isVisibleLogIn: false,
+     isFixed: false,
+     isWhite: true,
+     isSingleLogo: true,
+}) %>
+
+<%=_.template(require('../templates/menu.html'))({
+    specialLinks: [
+        {title: "Препараты", url: "products.html"},
+        {title: "Аптечное дело", url: "pharmacy.html"},
+    ],
+    spoilerTitle: "Врачебное дело",
+    spoilerLinks: [
+        {title: "Все области", url: "pharmacy.html"},
+        {title: "терапия", url: "pharmacy.html"},
+        {title: "гинекология", url: "pharmacy.html"},
+        {title: "дерматология", url: "pharmacy.html"},
+        {title: "аллергология", url: "pharmacy.html"},
+        {title: "неврология", url: "pharmacy.html"},
+        {title: "ревматология", url: "pharmacy.html"},
+        {title: "травматология", url: "pharmacy.html"},
+        {title: "гастроэнтерология", url: "pharmacy.html"},
+        {title: "проктология", url: "pharmacy.html"},
+    ],
+    mainLinks: [
+        {title: "ОПРОСЫ", url: "post.html"},
+        {title: "Вебинары", url: "webinars.html"},
+        {title: "новости", url: "news.html"},
+        {title: "вопрос-ответ", url: "#"},
+        {title: "Календарь событий", url: "#"},
+    ],
+}) %>
+
+<main class="project">
+
+    <section class="project-header">
+
+        <video muted loop class="project-header__video" >
+            <source src="img/video/second-video.mp4" type="video/mp4">
+        </video>
+
+        <div class="project-header-decor-third"></div>
+        <div class="project-header-decor-second"></div>
+        <div class="project-header-decor-first"></div>
+
+
+
+        <%=_.template(require('../templates/breadcrumbs.html'))({
+            list: [
+                {url: '/', title: 'Главная'},
+                {url: 'project.html', title: 'Проекты'},
+            ],
+            target: 'Проект',
+        }) %>
+
+        <div class="container container-xl">
+            <div class="project-header-content">
+                <h1>Project name</h1>
+                <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco <br>
+                Laboris nisi ut aliquip ex ea commodo consequat</p>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container container-xl">
+            <div class="dropdown-wrap dropdown-wrap-project">
+                <h2>Материалы</h2>
+                <%=_.template(require('../templates/dropdown.html'))({
+                    title: "Тип материалов",
+                    buttonText: "Показать",
+                    dropdownId: "dropdown-5",
+                    list: [
+                        {text: "Видео"},
+                        {text: "Аудио"},
+                        {text: "Вебинары"},
+                        {text: "Статьи"},
+                        {text: "Исследования"},
+                        {text: "Проекты"},
+                        {text: "Тренинги"},
+                        {text: "Новости"},
+                        {text: "Библиотека"},
+                    ],
+                }) %>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container pharmacy-container">
+            <%=_.template(require('../templates/areas-cards.html'))() %>
+        </div>
+    </section>
+    <section>
+        <div class="container container-xl">
+            <div class="project-link-pagination-wrap"></div>
+            <a class="project-link-pagination" href="#">
+                <img src="img/icon/arrow-red.svg" alt="arrow">
+                <p>Показать больше</p>
+            </a>
+        </div>
+    </section>
+</main>
+
+<%=_.template(require('../templates/footer.html'))() %>

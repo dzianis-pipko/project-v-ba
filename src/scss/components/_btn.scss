@@ -1,0 +1,56 @@
+.btn {
+  display: block;
+  width: fit-content;
+  white-space: nowrap;
+  padding-top: 24px;
+  padding-bottom: 26px;
+  padding-left: 23px;
+  padding-right: 23px;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.5px;
+  border-radius: 8px;
+  background: $color-lightRed;
+  color: $color-white;
+  user-select: none;
+  text-align: center;
+  transition: background-color .3s ease-in-out;
+  cursor: pointer;
+
+  &:hover {
+    background: $color-red;
+  }
+
+  &:active {
+    background: $color-red;
+  }
+}
+
+.btn-logIn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-left: 40px;
+  padding-right: 41px;
+  padding-top: 16px;
+  padding-bottom: 20px;
+  text-transform: uppercase;
+  border-radius: 35px;
+  margin-right: 96px;
+  img {
+      width: 34px;
+      height: 34px;
+      margin-right: 17px;
+  }
+  span {
+      white-space: nowrap;
+      padding-top: 5px;
+  }
+}
+
+.btn-sign-up {
+  margin-right: 96px;
+  text-transform: uppercase;
+}
+

@@ -1,0 +1,172 @@
+.illustration {
+    margin-top: 70px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    
+
+    &__wrap {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+    }
+}
+
+.illustration-pharmacy {
+    width: 742.54px;
+    height: 648.3px;
+    position: relative;
+
+    &:hover {
+        .illustration-pharmacy__big-line {
+            opacity: 1;
+            transition: all .3s ease-in-out;
+        }
+        .illustration-pharmacy__medium-line {
+            opacity: 1;
+            transition: all .3s ease-in-out;
+        }
+        .illustration-pharmacy__small-line {
+            transform: translate(-50%, -50%) scale(1.05);
+            transition: all .3s ease-in-out;
+        }
+        .illustration-pharmacy__ellips {
+            transform: translate(-50%, -50%) scale(1.05);
+            transition: all .3s ease-in-out;
+        }
+        .illustration-pharmacy__girl {
+            transform: translate(-49.5%, -49.5%) scale(1.05) rotate(2deg);
+            transition: all .3s ease-in-out;
+        }
+        .illustration-pharmacy__face-girl {
+            transform: translate(-51%, -51%) scale(1) rotate(2deg);
+            transition: all .3s ease-in-out;
+        }
+        .illustration-pharmacy__boy {
+            transform: translate(-50%, -50%) scale(1.05) rotate(-2deg);
+            transition: all .3s ease-in-out;
+        }
+        .illustration-pharmacy__face-boy {
+            transform: translate(-49.5%, -51%) scale(1) rotate(-2deg);
+            transition: all .3s ease-in-out;
+        }
+    }
+
+    &__big-line {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 648.3px;
+        transition: all .3s ease-in-out;
+        opacity: 0;
+    }
+    &__medium-line {
+        position: absolute;
+        top: 50%;
+        bottom: 0;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        transition: all .3s ease-in-out;
+        opacity: 0;
+
+    }
+    &__small-line {
+        position: absolute;
+        top: 50%;
+        bottom: 0;
+        left: 50%;
+        transform: translate(-50%, -50%) scale(1);
+        transition: all .3s ease-in-out;
+
+    }
+    &__ellips {
+        position: absolute;
+        top: 50%;
+        bottom: 0;
+        left: 50%;
+        transform: translate(-50%, -50%) scale(1);
+        transition: all .3s ease-in-out;
+    }
+    &__girl {
+        position: absolute;
+        top: 51%;
+        // bottom: 0;
+        left: 50%;
+        transform: translate(-50%, -50%) scale(1) rotate(0deg);
+        transition: all .3s ease-in-out;
+    }
+    &__face-girl {
+        position: absolute;
+        top: 51%;
+        // bottom: 0;
+        left: 50%;
+        transform: translate(-50%, -50%) scale(1) rotate(0deg);
+        transition: all .3s ease-in-out;
+    }
+    &__boy {
+        position: absolute;
+        top: 51.5%;
+        // bottom: 0;
+        left: 50%;
+        transform: translate(-50%, -50%) scale(1) rotate(0deg);
+        transition: all .3s ease-in-out;
+    }
+    &__face-boy {
+        position: absolute;
+        top: 52%;
+        // bottom: 0;
+        left: 50%;
+        transform: translate(-50.5%, -50%) scale(1) rotate(0deg);
+        transition: all .3s ease-in-out;
+    }
+    &__link-video {
+        position: absolute;
+        bottom: 37px;
+        left: -90px;
+    }
+    &__link-library {
+        position: absolute;
+        bottom: 351px;
+        left: -159px;
+    }
+    &__link-calculate {
+        position: absolute;
+        bottom: 351px;
+        left: -272px;
+    }
+    &__link-news {
+        position: absolute;
+        bottom: 551px;
+        left: 32px;
+    }
+    &__link-articles {
+        position: absolute;
+        bottom: 610px;
+        left: 294px;
+    }
+    &__link-projects {
+        position: absolute;
+        bottom: 413px;
+        left: 615px;
+    }
+    &__link-recomendations {
+        position: absolute;
+        bottom: 413px;
+        left: 543px;
+    }
+    &__link-webinars {
+        position: absolute;
+        bottom: 223px;
+        left: 720px;
+    }
+    &__link-trainings {
+        position: absolute;
+        bottom: 37px;
+        left: 550px;
+    }
+}

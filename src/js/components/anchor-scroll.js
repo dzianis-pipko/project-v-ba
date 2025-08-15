@@ -1,0 +1,31 @@
+export default function () {
+    location.hash && smoothScrollTo(location.hash);
+    const anchors = document.querySelectorAll('a[href^="#"]');
+
+    anchors.length && anchors.forEach(
+        anchor => {
+            anchor.addEventListener(
+            "click", function (e) {
+                    e.preventDefault();
+                    smoothScrollTo(anchor.getAttribute('href'));
+                }
+        );
+        }
+    )
+
+    function smoothScrollTo(target)
+    {
+        if (target === '#') return;
+        const targetEl = document.querySelector(target);
+        if (targetEl) {
+            const offsetTop = document.querySelector(target).offsetTop;
+
+            scroll(
+                {
+                    top: offsetTop,
+                    behavior: "smooth"
+                }
+            );
+        }
+    }
+}

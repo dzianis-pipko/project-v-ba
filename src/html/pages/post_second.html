@@ -1,0 +1,218 @@
+<%=_.template(require('../templates/header.html'))({
+    title: "Bayer",
+    menu: {},
+    isVisibleLogIn: false,
+    isFixed: true,
+    isWhite: false,
+    isSingleLogo: false,
+}) %>
+
+<%=_.template(require('../templates/menu.html'))({
+   specialLinks: [
+       {title: "Препараты", url: "products.html"},
+       {title: "Аптечное дело", url: "pharmacy.html"},
+   ],
+   spoilerTitle: "Врачебное дело",
+   spoilerLinks: [
+        {title: "Все области", url: "pharmacy.html"},
+        {title: "терапия", url: "pharmacy.html"},
+        {title: "гинекология", url: "pharmacy.html"},
+        {title: "дерматология", url: "pharmacy.html"},
+        {title: "аллергология", url: "pharmacy.html"},
+        {title: "неврология", url: "pharmacy.html"},
+        {title: "ревматология", url: "pharmacy.html"},
+        {title: "травматология", url: "pharmacy.html"},
+        {title: "гастроэнтерология", url: "pharmacy.html"},
+        {title: "проктология", url: "pharmacy.html"},
+    ],
+   mainLinks: [
+        {title: "ОПРОСЫ", url: "post_first.html"},
+        {title: "Вебинары", url: "webinars.html"},
+        {title: "новости", url: "news.html"},
+        {title: "вопрос-ответ", url: "#"},
+        {title: "Календарь событий", url: "#"},
+    ],
+}) %>
+
+<main class="post">
+    <%=_.template(require('../templates/full-screen-decor.html'))() %>
+    <%=_.template(require('../templates/breadcrumbs.html'))({
+        list: [
+            {url: '/', title: 'Главная'},
+        ],
+        target: 'post',
+    }) %>
+    <section>
+        <!-- <div aria-hidden="true">
+            <a href="#" id="back" rel="nofollow" >
+                <span class="back_btn">
+                    <img src="img/icon/post-arrow-back.svg" alt="arrow">
+                </span>
+            </a>
+        </div> -->
+        <div class="back-wrap">
+            <img class="back-icon" src="img/icon/arrowLeftMenu.svg" alt="back">
+        </div>
+        <div class="paragraph--type--mini-banner">
+            <div class="image-and-text">
+                <img class="post-top__img" src="img/post/top_img_second_article.png" alt="Example">
+
+            </div>
+        </div>
+    </section>
+
+    <section class="post-section">
+        <div class="container container-xl">
+            <div class="post-element-one">
+                <h1>Как обеспечить нутрициальную поддержку беременности?</h1>
+            </div>
+            <div class="post-element-one">
+                <div class="post-element__item-flex-one">
+                    <p>Недостаточное потребление витаминов и минералов негативно влияет на течение и исход беременности, повышая риск осложнений со стороны матери и плода. При этом у большинства женщин преобладают сочетанные микронутриентные дефициты, и назначение одного-двух витаминов не принесет желаемого эффекта.</p>
+                    <p><span class="color">Для нутрициальной поддержки лучше использовать витаминно-минеральные комплексы (ВМК).</span> Клиническая эффективность сочетанного применения микронутриентов в составе ВМК основана на фармакодинамическом синергизме микронутриентов и их производных.</p>
+                    <!-- <div class="img-inscription mt72">
+
+                    </div> -->
+                    <div class="post-element__item-flex-one mt94">
+                        <img src="img/post/vitamins_second_article.jpg" alt="Example">
+                    </div>
+
+
+                </div>
+            </div>
+            <div class="post-element-one">
+                <div class="field--name-field-headline field__item post-element__w800_first">Дефицит микронутриентов
+                    и&nbsp;патология беременности</div>
+                <div class="post-element__w976 mt35">
+                    <img src="img/post/vitamin_D3.png" alt="Example">
+                    <div class="post-element__item-flex-one">
+                        <p class="left"><strong>Витамин D3 играет ключевую роль в децидуализации и имплантации плаценты,</strong> поэтому сниженная концентрация 25(OH)D3 в сыворотке крови (<30 нг/мл) считается предиктором риска преэклампсии (ПЭ). Группам высокого риска (пациентки с гестационным сахарным диабетом, ожирением, ограниченно пребывающие на солнце) <span class="color">на протяжении всей беременности следует применять витамин D3 в составе ВМК или монопрепаратов в дозах 500–1000 МЕ/сут.</span>
+                        </p>
+                    </div>
+                </div>
+                <div class="post-element__w976 mt62">
+                    <img src="img/post/vitamin_B12.png" alt="Example">
+                    <div class="post-element__item-flex-one">
+                        <p class="left"><strong>Недостаточность фолатов и витамина B12 во время беременности остается важной причиной ранней потери беременности, врожденных пороков развития (ВПР) плода,</strong> низкой массы тела при рождении, ПЭ и др. Предпочтительно назначать фолаты <span class="color">в дозе 400–800 мкг/сут в составе ВМК
+                            за 1–3 месяца до наступления беременности.</span>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="post-element__w976 mt62">
+                    <img src="img/post/vitamin_Fe.png" alt="Example">
+                    <div class="post-element__item-flex-one">
+                        <p class="left"><strong>Профилактический прием железа в дозах до 60 мг/сут также снижает риск преждевременных родов (до 34-й недели),</strong> анемии, послеродовых инфекций, низкой массы тела при рождении. Недостаточное потребление магния <span class="color">(<250 мг/сут),</span> приводящее к дефициту этого минерала <span class="color">(концентрация в сыворотке крови <0,75 ммоль/л),</span> связано с повышенной концентрацией С-реактивного белка в крови.
+                        </p>
+                    </div>
+                </div>
+                <div class="post-element__w976 mt62">
+                    <img src="img/post/vitamin_A.png" alt="Example">
+                    <div class="post-element__item-flex-one">
+                        <p class="left"><strong>Витамин А включен в состав формулы ВМК для беременных, разработанной Всемирной организацией здравоохранения.</strong> Физиологическая потребность в <span class="color">
+                            витамине A составляет
+                                800–1000 мкг/сут,
+                        </span> верхний допустимый уровень потребления — 3000 мкг/сут. Метаанализ 55 исследований (n = 426 098) подтвердил, что <span class="color">прием витамина А во время беременности способствует нормальному физическому развитию ребенка. </span>
+                            По данным рандомизированных исследований, витамин А снижал риск преждевременных родов на 9% (p < 0,001),
+                            а по результатам наблюдательных исследований — на 62%
+                            (p = 0,029).
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="post-element-one">
+                <div class="post-element__item-flex-one mt72">
+                    <img src="img/post/woman_second_article.jpg" alt="Example">
+
+                    <div class="field--name-field-headline field__item mt56 mb52 post-element__w800_first">Многокомпонентные ВМК
+                        и&nbsp;патология беременности</div>
+
+                    <p><span class="color">ВМК с фолиевой кислотой (ФК)</span> — более эффективный способ профилактики ВПР, чем монотерапия ФК. Результаты крупномасштабных рандомизированных и когортных контролируемых исследований ВМК <span class="color"><strong>Элевит Пронаталь</strong></span> показали, что применение этого ВМК в периконцептуальный период достоверно снижает распространенность ВПР
+                        в исследуемых популяциях.</p>
+                    <p>Кросс-секционное исследование артериальной гипертонии беременных (АГБ) показало, что в контрольной группе частота АГБ (3,5%) и ПЭ (1,4%) была выше, чем в группе, принимавшей 800 мкг/сут ФК (2,2 и 0,6% соответственно).</p>
+                    <div class="post-element__item-text left">
+                        <ul>
+                            <li class="check2 check3">
+                                <img src="img/icon/check.svg" alt="check">
+                                <p><span class="color">Заболеваемость снижалась еще больше</span> (АГБ — 1,5%, ПЭ — 0,1%) при приеме ФК в составе мультикомпонентных ВМК.</p>
+                            </li>
+                            <li class="check2 check3">
+                                <img src="img/icon/check.svg" alt="check">
+                                <p>Прием мультикомпонентных ВМК <span class="color">нормализует набор массы тела</span> у беременных со сроком гестации от 12 до 27 нед.</p>
+                            </li>
+                            <li class="check2 check3">
+                                <img src="img/icon/check.svg" alt="check">
+                                <p>Соответствующий нормам набор массы тела <span class="color">выявили у 96,7% женщин в группе ВМК</span> и у 94,4% женщин в группе плацебо (n = 7573, различие 2,3%, p = 0,022).</p>
+                            </li>
+                            <li class="check2 check3">
+                                <img src="img/icon/check.svg" alt="check">
+                                <p>Метаанализ 9 наблюдательных исследований подтвердил, что прием ВМК во время беременности связан со <span class="color">снижением риска расстройств аутистического спектра</span> (n = 231 163, 4459 случаев) на 38% (р = 0,003).</p>
+                            </li>
+
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="post-element-one">
+                <div class="field__item mt86 mb56">
+                    <div class="layout-col-2">
+                        <div class="field--name-field-content reverse white-article">
+                            <!-- <div class="field__item-left ml20" style="margin-bottom: 0px;">
+                                <img class="img604x392" src="img/default-image.jpg" alt="Example">
+                            </div> -->
+                            <div class="field__item-right" style="margin-bottom: 0px;">
+                                <h2>Заключение</h2>
+                                <p>Несбалансированное питание — модифицируемый фактор риска патологий беременности. Наиболее рациональная стратегия профилактики — использование многокомпонентных ВМК, способствующих компенсации суточных потребностей в различных микронутриентах. Прием таких ВМК особенно важен для женщин из групп риска (с тромбофилией, избыточной массой тела или отягощенным акушерско-гинекологическим анамнезом).</p>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="post-element__item-flex-one left">
+                    <div class="source"><strong>Источник:</strong></div>
+                    <div class="source__item">Громова О. А., Торшин И. Ю., Тетруашвили Н. К. Витамины и микроэлементы для нутрициальной поддержки беременности // Вопросы гинекологии, акушерства и перинатологии. 2023. № 2. с.115–123.</div>
+                    <div class="source__item">CH-20231220-74</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="post-section">
+        <div class="container container-xl">
+            <div class="btn bottom-btns">
+                <div class="bottom-btns__item">
+                    <p>Смотреть больше по теме:</p>
+                </div>
+                <div class="bottom-btns__item">
+                    <button id="post-btn">
+                        <div class="btns-item__text">
+                            <h5>Тематика 1</h5>
+                        </div>
+                    </button>
+                    <button id="post-btn">
+                        <div class="btns-item__text">
+                            <h5>Тематика 2</h5>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- <%=_.template(require('../templates/full-screen-decor.html'))() %>
+    <%=_.template(require('../templates/breadcrumbs.html'))({
+        list: [
+            {url: '/', title: 'Главная'},
+        ],
+        target: 'Препараты',
+    }) %>
+   <section class="post-section">
+
+   </section> -->
+
+<!-- >>>>>>> assets/src/html/pages/post.html -->
+</main>
+
+<%=_.template(require('../templates/footer.html'))() %>

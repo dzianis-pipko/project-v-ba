@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="34" height="34" viewBox="0 0 34 34">
+  <g id="Сгруппировать_13853" data-name="Сгруппировать 13853" transform="translate(-4.305 -3.236)">
+    <path id="Контур_5783" data-name="Контур 5783" d="M24.448,8.5A15.282,15.282,0,1,0,39.73,23.784,15.3,15.3,0,0,0,24.448,8.5Zm0,3.3a4.99,4.99,0,1,1-4.99,4.99A4.99,4.99,0,0,1,24.448,11.8ZM15.075,31.889a9.372,9.372,0,1,1,18.745,0C33.82,37.065,15.075,37.065,15.075,31.889Z" transform="translate(-3.547 -3.548)" fill="none"/>
+    <g id="Сгруппировать_13854" data-name="Сгруппировать 13854" transform="translate(0.405)">
+      <ellipse id="Эллипс_323" data-name="Эллипс 323" cx="4.685" cy="4.685" rx="4.685" ry="4.685" transform="translate(16.215 7.677)" fill="#fff"/>
+      <path id="Контур_5785" data-name="Контур 5785" d="M33.756,45.948a8.8,8.8,0,0,0-8.8,8.8c0,4.86,17.6,4.86,17.6,0A8.8,8.8,0,0,0,33.756,45.948Z" transform="translate(-12.856 -26.902)" fill="#fff"/>
+    </g>
+    <g id="Эллипс_324" data-name="Эллипс 324" transform="translate(4.305 3.236)" fill="none" stroke="#fff" stroke-width="2">
+      <circle cx="17" cy="17" r="17" stroke="none"/>
+      <circle cx="17" cy="17" r="16" fill="none"/>
+    </g>
+  </g>
+</svg>

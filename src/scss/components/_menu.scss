@@ -1,0 +1,213 @@
+.menu {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    background-color: $color-white;
+    width: 480px;
+    height: 100vh;
+    z-index: 99;
+    transform: translateX(-100%);
+    // transform: translateX(0%);
+    transition: transform .3s ease-in-out;
+    z-index: 999;
+
+    // .menu-logo {
+    //     width: 421.6px;
+    //     height: 204px;
+    // }
+
+    .menu-open-wrap {
+        width: 192px;
+        height: 192px;
+        background-color: rgba(0, 97, 127, 0.5);
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        border-radius: 50%;
+        padding-right: 60px;
+        position: absolute;
+        top: 50%;
+        left: 430px;
+        transform: translateY(-50%) translateX(0%);
+        // transform: translateX(0%);
+        transition: transform .3s ease-in-out;
+        z-index: -1;
+        cursor: pointer;
+
+
+        .menu-open {
+            width: 37px;
+            height: 74px;
+            transform: rotate(180deg);
+        }
+    }
+
+    .menu-container {
+        width: 100%;
+        position: relative;
+        height: 100%;
+        overflow: hidden;
+
+        .logo-wrap {
+            position: absolute;
+            left: 0;
+            top: 0;
+            right: 0;
+            background-color: $color-white;
+            z-index: 99;
+            display: inline-block;
+            width: 421.6px;
+            height: 204px;
+
+            a {
+                .menu-logo {
+                    width: 421.6px;
+                    height: 204px;
+                    color: #0e384f;
+                }
+            }
+        }
+        
+
+        .menu-container__wrap {
+            width: 100%;
+            height: 100%;
+            background-color: $color-white;
+            overflow-y: scroll;
+            padding-left: 46px;
+            padding-right: 56px;
+            padding-top: 204px;
+
+            &::-webkit-scrollbar {
+                width: 0px;
+            }
+
+            .menu-nav {
+
+                .menu-nav__container {
+                    width: 100%;
+                }
+                  
+                .menu-nav__container-item {
+                    border-bottom: 1px solid $color-garyLight;
+                    
+                    &:first-child {
+                        border-top: 1px solid $color-garyLight;
+                    }
+              
+                    .menu-nav__link {
+                        height: 102px;
+                        cursor: pointer;
+                        display: flex;
+                        justify-content: flex-start;
+                        align-items: center;
+                        font-weight: $font;
+                        font-weight: 700;
+                        font-size: 20px;
+                        letter-spacing: .5px;
+                        text-transform: uppercase;
+                        text-decoration: none;
+                    }
+                }
+    
+                .accordion {
+                    width: 100%;
+                    margin-bottom: 40px;
+                    position: relative;
+
+
+                    .accordion-header-link {
+                        display: block;
+                        cursor: pointer;
+                        text-decoration: none;
+                        font-weight: $font;
+                        font-weight: 700;
+                        font-size: 20px;
+                        letter-spacing: .5px;
+                        text-transform: uppercase;
+                        height: 102px;
+                        display: flex;
+                        justify-content: flex-start;
+                        align-items: center;
+                    }
+                    .accordion-header-icon {
+                        position: absolute;
+                        top: 40px;
+                        right: 0;
+                        width: 20px;
+                        height: 20px;
+                        transition: transform .3s ease-in-out;
+
+                        &.active {
+                            transform: rotate(315deg);
+                            transition: transform .3s ease-in-out;
+                        }
+                    }
+                }
+                
+                ul.accordion-content {
+                    height: 0;
+                    max-height: 500px;
+                    display: block;
+                    // padding: 10px;
+                    // max-height: 0;
+                    overflow: hidden;
+                    transition: all 0.3s ease-in-out;
+                
+                    &.active {
+                        // height: 500;
+                        max-height: 500px;
+                        transition: all 0.3s ease-in-out;
+                    }
+                    margin-left: 20px;
+                    li {
+                        margin-bottom: 30px;
+                        .accordion-content-link {
+                            font-weight: 400;
+                            font-size: 16px;
+                            letter-spacing: 0.5px;
+                            text-decoration: none;
+                            text-transform: uppercase;
+                        }
+                    }
+                }
+                  
+                .menu-nav__defoult {
+    
+                    .menu-nav__defoult-item {
+                        margin-bottom: 30px;
+                        .menu-nav__link {
+                            font-weight: 400;
+                            font-size: 16px;
+                            letter-spacing: 0.5px;
+                            text-decoration: none;
+                            text-transform: uppercase;
+                        }
+                    }
+                }
+        
+            }
+        }
+
+        .menu-close-wrap {
+            width: 117px;
+            height: 117px;
+            background-color: $color-brilliantBlue;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            border-radius: 50%;
+            padding-left: 27.9px;
+            position: absolute;
+            bottom: 85px;
+            right: -48px;
+            cursor: pointer;
+
+            .menu-close {
+                width: 17.37px;
+                height: 34.74px;
+            }
+        }
+    }
+}

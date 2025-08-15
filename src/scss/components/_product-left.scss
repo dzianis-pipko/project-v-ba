@@ -1,0 +1,64 @@
+.product-left {
+    width: 556px;
+    position: relative;
+    &__title-wrap {
+        padding-top: 18px;
+        padding-bottom: 20px;
+        display: flex;
+        margin-bottom: 75px;
+        border-bottom: 1px solid $color-eggplant;
+        margin-bottom: 40px;
+    }
+    h1 {
+        font-weight: 700;
+        font-size: 50px;
+        display: flex;
+        align-items: flex-start;
+        flex-wrap: wrap;
+        // gap: 26px;
+        row-gap: 13px;
+        // column-gap: 26px;
+        column-gap: 39px;
+
+        span {
+            font-size: 28px;
+
+            &.product-left__first-title {
+                font-size: 50px;
+                font-weight: 700;
+                // margin-left: 13px;
+                span {
+                    position: absolute;
+                }
+            }
+
+            &.product-left__sub-title {
+                font-size: 50px;
+                font-weight: 700;
+                color: $color-lightRed;
+                // margin-left: 13px;
+                word-wrap: break-word; /* Разрешаем перенос слов */
+                white-space: normal;
+            }
+        }
+    }
+    &__desc-wrap {
+        p {
+            font-weight: 300;
+            font-size: 25px;
+            margin-bottom: 25px;
+
+            strong {
+                // font-weight: 500;
+                font-size: 25px;
+                margin-bottom: 25px;
+            } 
+        }
+        hr {
+            margin-bottom: 20px;
+            background-color: $color-eggplant;
+            color: $color-eggplant;
+            height: 1px;
+        }
+    }
+}

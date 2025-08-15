@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <!-- Meta -->
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+        <meta name="format-detection" content="telephone=no" />
+
+        <title><%=title%></title>
+
+        <!-- Favicon -->
+        <link
+            rel="apple-touch-icon"
+            sizes="180x180"
+            href="img/favicon/apple-touch-icon.png"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="img/favicon/favicon-32x32.png"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="img/favicon/favicon-16x16.png"
+        />
+        <link rel="manifest" href="img/favicon/site.webmanifest" />
+        <link
+            rel="mask-icon"
+            href="img/favicon/safari-pinned-tab.svg"
+            color="#5bbad5"
+        />
+        <meta name="msapplication-TileColor" content="#3DD98E" />
+        <meta name="theme-color" content="#ffffff" />
+
+        <!-- Preloading fonts -->
+        <link
+            rel="preload"
+            href="fonts/FontName.woff2"
+            as="font"
+            type="font/woff2"
+            crossorigin="anonymous"
+        />
+
+        <!-- Styles -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body>
+        <% if(isFixed) { %>
+            <header class="header header-fixed">
+        <% } else if(isTrainings) { %>  
+            <header class="header header-colored-trainings">
+        <% } else if(isWebinars) { %> 
+            <header class="header header-colored-webinars">
+        <% } else if(isVideo) { %>
+            <header class="header header-colored-video">
+        <% } else if(isArticles) { %>
+            <header class="header header-colored-articles">
+        <% } else { %>
+            <header class="header">
+        <% } %>
+
+            <div class="header-wrap header-wrap-colored">
+                <div class="header-wrap__logo">
+                    <a href="/">
+                        <img id="logo" src="img/icon/logo-second-colored.svg" alt="logo">
+                    </a>
+                </div>
+
+                <section class="breadcrumbs breadcrumbs-padding">
+                    <div class="container">
+                        <ul class="colored--header">
+                            <li><a href="/">Главная</a></li>
+                            <li><%= headerTitle %></li>
+                        </ul>
+                        <div class="breadcrumbs__title">
+                            <h1><%= headerTitle %></h1>
+                        </div>
+                    </div>     
+                </section>
+
+                <div class="header-wrap__image">
+                    <img src="../../img/header-image.png" alt="">
+                    <% if(isTrainings) { %>
+                        <svg class="header-wrap__icon" xmlns="http://www.w3.org/2000/svg" width="104" height="104" viewBox="0 0 104 104">
+                            <g id="Сгруппировать_13826" data-name="Сгруппировать 13826" transform="translate(-1649 -576.264)">
+                              <g id="Сгруппировать_13818" data-name="Сгруппировать 13818" transform="translate(1649 576)">
+                                <g id="Эллипс_313" data-name="Эллипс 313" transform="translate(0 0.264)" fill="none" stroke="#b9e67f" stroke-width="4">
+                                  <circle cx="52" cy="52" r="52" stroke="none"/>
+                                  <circle cx="52" cy="52" r="50" fill="none"/>
+                                </g>
+                              </g>
+                              <path id="Объединение_5" data-name="Объединение 5" d="M2.551,51.009A2.411,2.411,0,0,1,0,48.458V2.551A2.41,2.41,0,0,1,2.551,0H35.708a2.411,2.411,0,0,1,2.55,2.551V48.458a2.412,2.412,0,0,1-2.55,2.552ZM5.1,40.808a2.409,2.409,0,0,0,2.551,2.547H25.507a2.549,2.549,0,0,0,0-5.1H7.653A2.411,2.411,0,0,0,5.1,40.808Zm0-10.2a2.412,2.412,0,0,0,2.551,2.551H30.6a2.551,2.551,0,1,0,0-5.1H7.653A2.41,2.41,0,0,0,5.1,30.6Zm0-10.2a2.411,2.411,0,0,0,2.551,2.552H30.6A2.41,2.41,0,0,0,33.157,20.4,2.409,2.409,0,0,0,30.6,17.852H7.653A2.41,2.41,0,0,0,5.1,20.4Zm0-10.2a2.41,2.41,0,0,0,2.551,2.551H30.6A2.409,2.409,0,0,0,33.157,10.2,2.411,2.411,0,0,0,30.6,7.65H7.653A2.412,2.412,0,0,0,5.1,10.2ZM43.357,40.808h7.653l-3.827,10.2Zm0-5.1V1.275A1.2,1.2,0,0,1,44.633,0h5.1a1.207,1.207,0,0,1,1.276,1.275V35.7Z" transform="translate(1675.626 602.713)" fill="#b8e57f"/>
+                            </g>
+                        </svg>
+                    <% } else if(isWebinars) { %>
+                        <svg class="header-wrap__icon" xmlns="http://www.w3.org/2000/svg" width="121.807" height="105.009" viewBox="0 0 121.807 105.009">
+                            <path id="Объединение_10" data-name="Объединение 10" d="M10711.876-1814.727a2.874,2.874,0,0,1-2.857-2.889v-2.741a9.452,9.452,0,0,1,9.4-9.506h22.963a9.459,9.459,0,0,1,9.41,9.506v2.741a2.879,2.879,0,0,1-2.857,2.889Zm45.436-8.667a1.437,1.437,0,0,1-1.369-1.087,15.264,15.264,0,0,0-5.062-7.712,1.507,1.507,0,0,1-.324-1.988,9.342,9.342,0,0,1,7.877-4.349h22.971a9.454,9.454,0,0,1,9.4,9.506v2.741a2.87,2.87,0,0,1-2.855,2.889Zm-85.455,0a2.874,2.874,0,0,1-2.855-2.889v-2.741a9.458,9.458,0,0,1,9.408-9.506h22.965a9.362,9.362,0,0,1,7.883,4.349,1.513,1.513,0,0,1-.322,1.988,15.264,15.264,0,0,0-5.062,7.712,1.45,1.45,0,0,1-1.377,1.087Zm46.516-24.006a11.6,11.6,0,0,1,11.531-11.657,11.6,11.6,0,0,1,11.531,11.657,11.6,11.6,0,0,1-11.531,11.657A11.594,11.594,0,0,1,10718.372-1847.4Zm40.016-8.668a11.6,11.6,0,0,1,11.529-11.657,11.6,11.6,0,0,1,11.535,11.657,11.6,11.6,0,0,1-11.535,11.658A11.593,11.593,0,0,1,10758.388-1856.068Zm-80.025,0a11.6,11.6,0,0,1,11.531-11.657,11.6,11.6,0,0,1,11.533,11.657,11.6,11.6,0,0,1-11.533,11.658A11.594,11.594,0,0,1,10678.362-1856.068Zm69.66,5.67a1.416,1.416,0,0,1-1.377-1.134,17.3,17.3,0,0,0-16.742-13.3,17.306,17.306,0,0,0-16.744,13.3,1.421,1.421,0,0,1-1.375,1.134h-3.713a1.414,1.414,0,0,1-1.387-1.732,17.361,17.361,0,0,0-.494-9.6,17.092,17.092,0,0,0-6.676-8.605,16.43,16.43,0,0,0-12.088-2.974,1.417,1.417,0,0,1-1.6-1.421v-39.228a5.744,5.744,0,0,1,5.717-5.778h77.166a5.747,5.747,0,0,1,5.719,5.778v39.282a1.417,1.417,0,0,1-1.613,1.437,16.3,16.3,0,0,0-10.25,1.5,17.569,17.569,0,0,0-9.014,10.213,17.28,17.28,0,0,0-.422,9.405,1.421,1.421,0,0,1-1.4,1.724Zm-27.893-48.261v21.4a4.22,4.22,0,0,0,6.424,3.642l17.279-10.7a4.3,4.3,0,0,0,0-7.284l-17.279-10.7a4.157,4.157,0,0,0-2.2-.637A4.249,4.249,0,0,0,10720.13-1898.659Z" transform="translate(-10669.001 1919.736)" fill="#fff" opacity="0.4"/>
+                        </svg>
+                    <% } else if(isVideo) { %>
+                        <svg class="header-wrap__icon" xmlns="http://www.w3.org/2000/svg" width="104" height="104" viewBox="0 0 104 104">
+                            <g id="Сгруппировать_13817" data-name="Сгруппировать 13817" transform="translate(0 0)">
+                                <g id="Сгруппировать_13809" data-name="Сгруппировать 13809" transform="translate(0 0)">
+                                <g id="Эллипс_306" data-name="Эллипс 306" transform="translate(0 0)" fill="none" stroke="#ff83a1" stroke-width="4">
+                                    <circle cx="52" cy="52" r="52" stroke="none"/>
+                                    <circle cx="52" cy="52" r="50" fill="none"/>
+                                </g>
+                                <path id="Многоугольник_5" data-name="Многоугольник 5" d="M24.578,0,49.156,37.686H0Z" transform="translate(76.603 27.276) rotate(90)" fill="#ff83a1"/>
+                                </g>
+                            </g>
+                        </svg>
+                    <% } else if(isArticles) { %>
+                        <svg class="header-wrap__icon" xmlns="http://www.w3.org/2000/svg" width="104" height="104" viewBox="0 0 104 104">
+                            <g id="Сгруппировать_13809" data-name="Сгруппировать 13809" transform="translate(-0.235 -0.236)">
+                              <g id="Эллипс_306" data-name="Эллипс 306" transform="translate(0.235 0.236)" fill="none" stroke="#66d7ff" stroke-width="4">
+                                <circle cx="52" cy="52" r="52" stroke="none"/>
+                                <circle cx="52" cy="52" r="50" fill="none"/>
+                              </g>
+                              <path id="Объединение_4" data-name="Объединение 4" d="M5.591,67.015c-1.363,0-3.666-1.858-.946-4.58S7.781,58.786,9.7,58.786H20.97C13.392,56.036,7.684,48.811,6.48,39.96H1.543A1.521,1.521,0,0,1,0,38.292V34.955a1.521,1.521,0,0,1,1.543-1.668H16.971a1.52,1.52,0,0,1,1.541,1.668v3.337a1.52,1.52,0,0,1-1.541,1.669H12.651c1.544,7.676,7.714,13.348,15.119,13.348,8.638,0,15.426-7.34,15.426-16.685A16.473,16.473,0,0,0,32.707,20.938l-6.481,7.009a1.416,1.416,0,0,1-2.159,0l-1.234-1.335-2.777,3a1.417,1.417,0,0,1-2.16,0l-2.157-2.337a2.151,2.151,0,0,1,0-2.668l2.775-2.67-.924-1.335a1.705,1.705,0,0,1,0-2.335L32.4,1.918a1.414,1.414,0,0,1,2.16,0l1.233,1.335,2.47-3a3.169,3.169,0,0,1,2.467,0l2.16,2.335c.308.669.308,2-.31,2.337l-2.467,3,1.233,1a1.7,1.7,0,0,1,0,2.335L37.333,15.6A24.232,24.232,0,0,1,49.365,36.623c0,10.394-6.1,19.085-14.685,22.163h8.758c1.952,0,2.479.877,5.253,3.649s.223,4.58-1.14,4.58Z" transform="translate(25.251 14.515)" fill="#66d7ff"/>
+                            </g>
+                        </svg>
+                    <% } else { %>
+                            
+                    <% } %>
+                
+                    
+                </div>
+                
+                <% if(isVisibleLogIn) { %>
+                    <button class="btn btn-logIn">
+                        <img src="img/icon/personIcon.svg" alt="icon">
+                        <span>Личный кабинет</span>
+                    </button>
+                    <!-- <button class="btn">
+                        Войти / зарегистрироваться
+                    </button> -->
+                <% } else { %>
+                   
+                <% } %>   
+
+            </div>
+        </header>
+    </body>
+</html>
